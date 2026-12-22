@@ -6,6 +6,8 @@
 
 Only `winter-2026/` is the Jekyll source. Edit the dates in `winter-2026/_data/schedule.yml` and selective instructor reading suggestions in `winter-2026/_data/corrections.yml`. Use the Parkyoungsa 2026 edition for Korean page numbers. The suggestions are not official publisher errata. Do not sync the summer translation or its automated errata into this edition.
 
+The chapter number joins the schedule, the ten prep guides and the corrections. Use `kind: 독해 주의` for a reading question rather than a suggested change. The public `_data/readings.yml` maps chapters 5, 6, 7 and 9 to the bibliography, sheet number and Postscript passage. Keep the translated excerpts and instructor drafts out of this repository. Check sheet numbers against the separately reviewed eTL handout before release.
+
 Run `bundle exec jekyll build` and `ruby .github/check-course.rb` from the repository root. The check runs in CI and before Pages upload. Review new routes and assets explicitly in that check. Preview with `bundle exec jekyll serve` at `/HartConcept/`. Pushing to main triggers deployment; release is a separate decision.
 
 The summer 002 tree is preserved at commit `0538673c321c26564b893aa7ed0a60c5a4caec64` (local tag `summer-2026-002`). Use a separate checkout for historical builds, not a second public copy. The winter archive page only describes the previous course. Exclusion from Pages does not restrict access to files already in a public Git history.

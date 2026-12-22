@@ -1,0 +1,3 @@
+{% assign reading = site.data.readings | where: 'chapter', page.nav_order | first %}
+<h2 id="reading">함께 읽을 반론 · {{ reading.author }}</h2>
+<p class="citation"><strong lang="en">“{{ reading.title }}”</strong><br>{{ reading.book }}, {{ reading.span }} 발췌.<br><a href="https://myetl.snu.ac.kr/">eTL</a> 수강생용 공통 발췌본 {{ reading.sheet }}쪽 · 후기 {{ reading.postscript }}</p>

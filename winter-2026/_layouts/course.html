@@ -24,11 +24,13 @@
       {% if page.parent == '장별 강독 가이드' %}
         <nav class="running-title" aria-label="가이드 차례">
           <a href="{{ '/reading-guides/' | relative_url }}">장별 강독 가이드</a>
-          {% for guide in chapters %}
-            {% if guide.parent == page.parent %}
-              <a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>제{{ guide.nav_order }}장</a>
-            {% endif %}
-          {% endfor %}
+          <div class="chapter-index">
+            {% for guide in chapters %}
+              {% if guide.parent == page.parent %}
+                <a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>제{{ guide.nav_order }}장</a>
+              {% endif %}
+            {% endfor %}
+          </div>
         </nav>
       {% endif %}
       {{ content }}

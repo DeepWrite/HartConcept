@@ -36,4 +36,4 @@ permalink: /reading-guides/chapter-03-prep/
 
 법을 하나의 형식으로 설명할 수 있다는 것과 그 설명이 법의 여러 기능을 잘 보여 준다는 것은 같은 주장일까요? 한 사례를 골라 어떤 차이를 생략해도 되는지, 어디서부터 왜곡이 생기는지 조의 판단을 밝혀 보세요.
 
-[제4장 이후의 발제 주제 보기]({{ '/reading-guides/#choose' | relative_url }})
+[다음 강독: 제4장 주권자와 피치자]({{ '/reading-guides/chapter-04-prep/' | relative_url }})

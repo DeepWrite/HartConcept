@@ -31,6 +31,9 @@ permalink: /
     <div class="subject">
       {% if day.path %}<a href="{{ day.path | relative_url }}">{{ day.title }}</a>{% else %}{{ day.title }}{% endif %}
       <div class="question">{{ day.note }}</div>
+      {% if day.chapter %}
+      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#ch{{ day.chapter }}">교정표</a>{% for work in site.data.readings %}{% if work.chapter == day.chapter %} · <a href="{{ day.path | relative_url }}#reading">{{ work.author }} 공통 발췌 {{ work.sheet }}쪽</a>{% endif %}{% endfor %}</div>
+      {% endif %}
     </div>
     <div class="pages">{% if day.pages %}{{ day.pages }}쪽{% endif %}</div>
     <div class="format">{{ day.format }}</div>

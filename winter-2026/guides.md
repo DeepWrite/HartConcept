@@ -7,50 +7,51 @@ permalink: /reading-guides/
 
 # 장별 강독 가이드
 
-## 개강 강독
+## 제1~10장 차례
 
-- [제1장 끈질긴 질문들]({{ '/reading-guides/chapter-01-prep/' | relative_url }}) · 1~22쪽<br />
-  법을 알아볼 줄 아는 사람도 왜 법이 무엇인지 다시 물을까요?
-- [제2장 법, 명령, 그리고 지시]({{ '/reading-guides/chapter-02-prep/' | relative_url }}) · 23~34쪽<br />
-  강도 한 사람의 지시에서 출발해 한 나라의 법을 설명하려면 무엇을 더해야 할까요?
-- [제3장 법의 다양성]({{ '/reading-guides/chapter-03-prep/' | relative_url }}) · 35~64쪽<br />
-  유언이 효력을 얻지 못한 일을 처벌이라고 부르면 무엇을 놓칠까요?
+<ol class="guide-contents">
+{% for lesson in site.data.schedule %}{% if lesson.chapter %}
+  <li><a href="{{ lesson.path | relative_url }}">{{ lesson.title }}</a><span>{{ lesson.pages }}쪽</span></li>
+{% endif %}{% endfor %}
+</ol>
 
 읽으면서 **누가 한 주장인지, 그 주장을 어떤 사례가 시험하는지, 사례에서 결론이 어디까지 따라오는지** 표시해 보세요. [교재 용어와 교정표]({{ '/texts/' | relative_url }})
 
 ## 발제할 장 고르기 {#choose}
 
-**제3장 · 계약과 유언, 법적 효과**<br />
+**[제3장 · 계약과 유언, 법적 효과]({{ '/reading-guides/chapter-03-prep/' | relative_url }})**<br />
 한 가지 사례를 조금씩 바꾸어 반례를 만드는 데 흥미가 있다면, 요건을 빠뜨린 유언과 금지된 행동을 나란히 놓아 보세요.
 
-**제4장 · 왕위 계승과 헌법**<br />
+**[제4장 · 왕위 계승과 헌법]({{ '/reading-guides/chapter-04-prep/' | relative_url }})**<br />
 새 왕이 처음 내린 지시를 따를 습관이 아직 없다면, 그날 만든 법은 왜 법일까요? 사고실험을 통해 권한과 복종의 관계를 검토합니다.
 
-**제5장 · 사회규칙과 책무**<br />
+**[제5장 · 사회규칙과 책무]({{ '/reading-guides/chapter-05-prep/' | relative_url }})**<br />
 모두가 같은 행동을 하는 것과 서로에게 그 행동을 요구하는 것은 어떻게 다를까요? 사회적 관행에서 무엇을 읽어 낼 수 있는지 따집니다.
 
-**제6장 · 법의 식별과 승인규칙**<br />
+**[제6장 · 법의 식별과 승인규칙]({{ '/reading-guides/chapter-06-prep/' | relative_url }})**<br />
 두 법관이 한 규칙의 효력을 두고 다툰다면 두 사람은 어디까지 합의하고 있을까요? 판단의 근거를 한 단계씩 거슬러 올라갑니다.
 
-**제7장 · 해석과 재량**<br />
+**[제7장 · 해석과 재량]({{ '/reading-guides/chapter-07-prep/' | relative_url }})**<br />
 판례를 두고 여러 해석이 가능할 때 판사가 새 법을 만드는지 묻습니다. 사례를 놓고 해석을 겨뤄 보고 싶은 조에 맞습니다.
 
-**제8장 · 정의와 도덕**<br />
+**[제8장 · 정의와 도덕]({{ '/reading-guides/chapter-08-prep/' | relative_url }})**<br />
 누구에게나 똑같이 적용된 부당한 법을 놓고 ‘공정하다’는 말이 어떤 평가인지 따집니다. 제9장에 앞서 평가 기준부터 구별합니다.
 
-**제9장 · 악법과 복종**<br />
+**[제9장 · 악법과 복종]({{ '/reading-guides/chapter-09-prep/' | relative_url }})**<br />
 부정의한 법을 법으로 인정할 때 그 법에 따를 이유까지 인정하게 될까요? 서로 다른 입장이 가져올 실천적 결과를 비교합니다.
 
-**제10장 · 국제법**<br />
+**[제10장 · 국제법]({{ '/reading-guides/chapter-10-prep/' | relative_url }})**<br />
 국가 안에서 찾은 법의 특징을 국가 사이에도 요구해야 할까요? 제1장에 등장했던 경계 사례로 돌아가 앞선 설명의 범위를 시험합니다.
 
 [조별 발표 준비와 구성 예시]({{ '/discussion/#template' | relative_url }})
 
 ## 반론에서 후기로 {#postscript}
 
-다음은 본문과 함께 검토할 짧은 반론입니다. 발췌 범위와 수업용 자료는 해당 수업 전에 별도로 안내합니다. 따로 한 편씩 발제하는 과제가 아닙니다.
+제5·6·7·9장에서는 **하트 본문을 먼저 읽고, 공통 발췌본에서 한 쪽씩** 더 읽습니다. 조별로 별도의 문헌 발제를 준비할 필요는 없습니다. 하트의 어느 문장이 비판을 받는지 표시해 두세요.
 
-- **제5장** · 드워킨, “The Model of Rules II” · 사람들이 관행을 따르지 않게 되면 책무도 사라질까요? 후기 제3절에서 다시 읽습니다.
-- **제6장** · 드워킨, “The Model of Rules I” · 자신의 잘못으로 이익을 얻어서는 안 된다는 원칙은 상속 판결 전에도 법이었을까요? 후기 제3·4절과 연결됩니다.
-- **제7장** · 드워킨, “Hard Cases” · 같은 상속 사건에서 결론이 자동으로 나오지 않는다면, 판결 전에는 누구에게도 권리가 없었을까요? 후기 제6절에서 다시 묻습니다.
-- **제9장** · 라즈, “Authority, Law and Morality” · 헌법이 잔혹한 형벌을 금지한다면, 법원은 어떤 형벌이 잔혹한지 판단할 때 이미 있던 법을 확인하는 걸까요? 후기 제2·5절과 대조합니다.
+{% for work in site.data.readings %}
+{% assign lesson = site.data.schedule | where: 'chapter', work.chapter | first %}
+<p class="reading-entry"><a href="{{ lesson.path | relative_url }}#reading"><strong>제{{ work.chapter }}장 · {{ work.focus }}</strong></a><br>{{ work.author }}, “{{ work.title }}” · 공통 발췌본 {{ work.sheet }}쪽 · 후기 {{ work.postscript }}</p>
+{% endfor %}
+
+한국어 발췌본은 겨울 006강좌 [eTL](https://myetl.snu.ac.kr/)에서 별도로 안내합니다. 본문에 표시한 쪽수는 박영사판, 각 문헌의 발췌 범위는 해당 영문판 기준입니다.

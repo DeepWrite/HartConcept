@@ -4,49 +4,66 @@
   path: /syllabus/
 - date: 12/25 (금)
   title: 제1장 끈질긴 질문들
+  chapter: 1
+  path: /reading-guides/chapter-01-prep/
   pages: 1~22
   format: 녹화 강의
   note: 법이 무엇인지 왜 거듭 묻는가?
-  path: /reading-guides/chapter-01-prep/
 - date: 12/28 (월)
   title: 제2장 법, 명령, 그리고 지시
+  chapter: 2
+  path: /reading-guides/chapter-02-prep/
   pages: 23~34
   format: 일정 최종 협의
   note: 강도의 지시와 법의 차이는 무엇인가?
-  path: /reading-guides/chapter-02-prep/
 - date: 12/30 (수)
   title: 제3장 법의 다양성
+  chapter: 3
+  path: /reading-guides/chapter-03-prep/
   pages: 35~64
   format: 조별 발제 시작
   note: 무효인 유언은 제재를 받은 것인가?
-  path: /reading-guides/chapter-03-prep/
 - date: 1/1 (금)
   title: 제4장 주권자와 피치자
+  chapter: 4
+  path: /reading-guides/chapter-04-prep/
   pages: 65~100
   format: Zoom 09:00~11:45
   note: 새 왕의 첫 법과 선왕의 법은 왜 유효한가?
 - date: 1/4 (월)
   title: 제5장 일차적 규칙과 이차적 규칙의 결합으로서의 법
+  chapter: 5
+  path: /reading-guides/chapter-05-prep/
   pages: 101~126
   note: 모두가 따르는 사실은 따라야 할 이유인가?
 - date: 1/6 (수)
   title: 제6장 법체계의 토대
+  chapter: 6
+  path: /reading-guides/chapter-06-prep/
   pages: 127~156
   note: 법원은 무엇을 근거로 법을 식별하는가?
 - date: 1/8 (금)
   title: 제7장 형식주의와 규칙회의주의
+  chapter: 7
+  path: /reading-guides/chapter-07-prep/
   pages: 157~194
   note: 어려운 사건에서 판사는 법을 만드는가?
 - date: 1/11 (월)
   title: 제8장 정의와 도덕
+  chapter: 8
+  path: /reading-guides/chapter-08-prep/
   pages: 195~232
   note: 나쁜 법도 공정하게 적용할 수 있는가?
 - date: 1/13 (수)
   title: 제9장 법과 도덕
+  chapter: 9
+  path: /reading-guides/chapter-09-prep/
   pages: 233~268
   note: 법적 효력과 복종할 이유는 어떻게 다른가?
 - date: 1/15 (금)
   title: 제10장 국제법
+  chapter: 10
+  path: /reading-guides/chapter-10-prep/
   pages: 269~298
   note: 국제법에도 승인규칙이 있는가?
 - date: 1/18 (월)

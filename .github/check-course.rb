@@ -6,9 +6,26 @@ require "yaml"
 base = YAML.safe_load_file("_config.yml").fetch("baseurl")
 paths = %w[
   / /syllabus/ /texts/ /reading-guides/ /discussion/ /ai-policy/
-  /final-paper/ /archive/ /reading-guides/chapter-01-prep/
-  /reading-guides/chapter-02-prep/ /reading-guides/chapter-03-prep/
+  /final-paper/ /archive/
 ]
+chapters = (1..10).to_a
+guides = chapters.map { |n| format("/reading-guides/chapter-%02d-prep/", n) }
+paths.concat(guides)
+lessons = YAML.safe_load_file("winter-2026/_data/schedule.yml").select { |row| row.key?("chapter") }
+corrections = YAML.safe_load_file("winter-2026/_data/corrections.yml")
+readings = YAML.safe_load_file("winter-2026/_data/readings.yml")
+abort "Check chapter schedule" unless lessons.map { |row| row.values_at("chapter", "path") } == chapters.zip(guides)
+abort "Check reading sheets" unless readings.map { |row| row.values_at("chapter", "sheet") } == [[5, 1], [6, 2], [7, 3], [9, 4]]
+abort "Check correction chapters" unless corrections.map { |row| row["number"] } == chapters
+corrections.zip(lessons).each do |chapter, lesson|
+  first, last = lesson.fetch("pages").split("~").map(&:to_i)
+  items = chapter.fetch("items")
+  abort "Empty chapter corrections" if items.empty?
+  items.each do |item|
+    abort "Incomplete correction in #{lesson['title']}" if item.values_at("page", "print", "read", "original", "source", "why").any? { |v| v.to_s.strip.empty? }
+    abort "Wrong chapter for page #{item['page']}" unless item["page"].to_s.split("~").all? { |p| (first..last).cover?(Integer(p)) }
+  end
+end
 assets = %w[
   course.css park.png nanum-myeongjo-LICENSE.txt
   nanum-myeongjo-korean-400-normal.woff2 nanum-myeongjo-korean-800-normal.woff2
@@ -25,6 +42,18 @@ Dir.chdir("_site") do
   abort "Symlinks in site" if files.any? { |f| File.symlink?(f) }
 
   pages = paths.to_h { |path| [base + path, File.read("#{path.delete_prefix('/')}index.html")] }
+  lessons.each do |lesson|
+    number = lesson.fetch("chapter")
+    guide = pages.fetch(base + lesson.fetch("path"))
+    abort "Missing corrections link for #{number}" unless guide.include?(%Q(href="#{base}/texts/#ch#{number}"))
+    reading = readings.find { |row| row["chapter"] == number }
+    abort "Unexpected reading section for #{number}" unless guide.include?('id="reading"') == !reading.nil?
+    next unless reading
+    ["title", "span", "postscript"].each do |field|
+      abort "Missing #{field} for #{number}" unless guide.include?(reading.fetch(field))
+    end
+    abort "Check reading link for #{number}" unless pages.fetch("#{base}/").include?(%Q(href="#{base}#{lesson['path']}#reading"))
+  end
   check_link = lambda do |from, link|
     path, fragment = link.split("#", 2)
     path = from if path.empty?
