@@ -1,5 +1,5 @@
 {% assign lesson = site.data.schedule | where: 'chapter', page.nav_order | first %}
-{% assign chapter = site.data.corrections | where: 'number', page.nav_order | first %}
+{% assign reading = site.data.readings | where: 'chapter', page.nav_order | first %}
 <p class="term">{{ lesson.date }}{% if lesson.format %} · {{ lesson.format }}{% endif %} · 박영사판 {{ lesson.pages }}쪽</p>
 <h1>{{ page.title }}</h1>
-<p class="references"><a href="{{ '/texts/' | relative_url }}#ch{{ page.nav_order }}">제{{ page.nav_order }}장 교정표 · {{ chapter.items | map: "page" | uniq | join: ", " }}쪽</a>{% for work in site.data.readings %}{% if work.chapter == page.nav_order %} · <a href="#reading">{{ work.author }} 발췌 {{ work.sheet }}쪽</a>{% endif %}{% endfor %}</p>
+{% include chapter-links.html %}

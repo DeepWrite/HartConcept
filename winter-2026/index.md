@@ -22,6 +22,8 @@ permalink: /
   <p><a href="{{ '/texts/' | relative_url }}">박영사 2026년판</a> 기준 · 별도 표시가 없으면 대면 수업</p>
 </div>
 
+제5·6·7·9장 수업에는 **추가 강독**이 있습니다. 교재를 읽은 뒤 [공통 발췌본]({{ '/reading-guides/' | relative_url }}#postscript)에서 표시한 **한 쪽씩** 준비하세요.
+
 <div class="timetable">
 {% assign meeting = 0 %}
 {% for day in site.data.schedule %}
@@ -32,7 +34,11 @@ permalink: /
       {% if day.path %}<a href="{{ day.path | relative_url }}">{{ day.title }}</a>{% else %}{{ day.title }}{% endif %}
       <div class="question">{{ day.note }}</div>
       {% if day.chapter %}
-      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#ch{{ day.chapter }}">교정표</a>{% for work in site.data.readings %}{% if work.chapter == day.chapter %} · <a href="{{ day.path | relative_url }}#reading">{{ work.author }} 공통 발췌 {{ work.sheet }}쪽</a>{% endif %}{% endfor %}</div>
+      {% assign extra = site.data.readings | where: 'chapter', day.chapter | first %}
+      {% if extra %}<div class="extra-reading"><a href="{{ day.path | relative_url }}#reading"><strong>추가 강독</strong> · {{ extra.author }} · 공통 발췌본 {{ extra.sheet }}쪽</a></div>{% endif %}
+      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#ch{{ day.chapter }}">교정표</a></div>
+      {% elsif day.postscript %}
+      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#postscript">후기 교정표</a> · <a href="{{ '/reading-guides/' | relative_url }}#postscript">반론과의 연결</a></div>
       {% endif %}
     </div>
     <div class="pages">{% if day.pages %}{{ day.pages }}쪽{% endif %}</div>

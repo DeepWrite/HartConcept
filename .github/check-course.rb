@@ -21,6 +21,7 @@ corrections.zip(lessons).each do |chapter, lesson|
   first, last = lesson.fetch("pages").split("~").map(&:to_i)
   items = chapter.fetch("items")
   abort "Empty chapter corrections" if items.empty?
+  abort "Out-of-order corrections" unless items.map { |i| i["page"].to_i } == items.map { |i| i["page"].to_i }.sort
   items.each do |item|
     abort "Incomplete correction in #{lesson['title']}" if item.values_at("page", "print", "read", "original", "source", "why").any? { |v| v.to_s.strip.empty? }
     abort "Wrong chapter for page #{item['page']}" unless item["page"].to_s.split("~").all? { |p| (first..last).cover?(Integer(p)) }
@@ -42,6 +43,8 @@ Dir.chdir("_site") do
   abort "Symlinks in site" if files.any? { |f| File.symlink?(f) }
 
   pages = paths.to_h { |path| [base + path, File.read("#{path.delete_prefix('/')}index.html")] }
+  timetable = pages.fetch("#{base}/")
+  abort "Check extra reading count" unless timetable.scan('class="extra-reading"').size == readings.size
   lessons.each do |lesson|
     number = lesson.fetch("chapter")
     guide = pages.fetch(base + lesson.fetch("path"))
@@ -52,7 +55,9 @@ Dir.chdir("_site") do
     ["title", "span", "postscript"].each do |field|
       abort "Missing #{field} for #{number}" unless guide.include?(reading.fetch(field))
     end
-    abort "Check reading link for #{number}" unless pages.fetch("#{base}/").include?(%Q(href="#{base}#{lesson['path']}#reading"))
+    entry = timetable.split('class="lesson"').find { |block| block.include?("<span>#{lesson['date']}</span>") }
+    link = %Q(href="#{base}#{lesson['path']}#reading"><strong>추가 강독</strong> · #{reading["author"]} · 공통 발췌본 #{reading["sheet"]}쪽)
+    abort "Check reading link for #{number}" unless entry&.include?(link)
   end
   check_link = lambda do |from, link|
     path, fragment = link.split("#", 2)

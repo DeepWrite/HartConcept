@@ -1,18 +1,38 @@
 - number: 1
   title: 끈질긴 질문들
   items:
+    - page: 7
+      print: "지역적 법체계"
+      read: "국내법체계"
+      source: "municipal legal system"
+      original: 5
+      why: "지방자치단체의 법을 예로 드는 것이 아닙니다. 국가 안의 표준적 사례를 출발점으로 삼아 국제법 같은 경계 사례를 검토합니다."
     - page: 10
       print: 다른 어떤 면모보다도
       read: 여러 면모 가운데
       source: this aspect among others
       original: 7
       why: 강제라는 면모도 있다는 말과 그것이 가장 두드러진다는 말은 다릅니다. 여기서 하트가 상대 이론에 어디까지 양보하는지 살펴보세요.
+    - page: 13
+      kind: 독해 주의
+      print: "엄명적 규칙"
+      read: "어떤 행동을 하거나 삼가라고 요구하는가?"
+      source: "mandatory rule"
+      original: 9
+      why: "여기서는 행위를 요구하는 규칙부터 살펴봅니다. 이 표현만으로 제3장의 의무부과 규칙이나 제5장의 책무가 성립하는 조건까지 설명한 것은 아닙니다."
     - page: 14
       print: 극장이 매주 규칙적으로 붐빈다
       read: 사람들이 매주 극장에 다닌다
       source: regular resort to the cinema
       original: 10
       why: 비교할 것은 사람들의 반복 행동입니다. 매주 다른 관객으로 극장이 붐벼도 같은 사람들에게 습관이 생겼다고 할 수 있을까요?
+    - page: 18
+      kind: 독해 주의
+      print: "법원(法源)"
+      read: "법이 나오는 원천인가, 이미 법인 것인가?"
+      source: "sources of law"
+      original: 13
+      why: "여기서 법원은 재판기관이 아닙니다. 법률을 법 자체와 구별하는 이 말을 하트 자신의 결론으로 읽어도 되는지 앞 문장을 보세요."
     - page: 22
       print: 지역적 법체계
       read: 국내법체계
@@ -34,6 +54,20 @@
       source: a substantially less eligible
       original: 19
       why: 위협은 직원이 돈을 지키는 선택을 전보다 불리하게 만듭니다. 그렇다고 선택지가 사라지거나 강도가 이미 성공한 것은 아닙니다.
+    - page: 27
+      kind: 독해 주의
+      print: "권위의 행사"
+      read: "위협을 가할 힘과 어떤 점에서 다른가?"
+      source: "authority / power to inflict harm"
+      original: 20
+      why: "실제로 해악을 가할 수 있는 사람이 지시할 자격까지 갖는지는 별개입니다. 권위를 이미 담은 말로 법의 권위를 설명하면 무엇이 남을까요?"
+    - page: 29~30
+      kind: 독해 주의
+      print: "말해진다"
+      read: "적용 대상과 공표 대상을 나누어 보세요."
+      source: "addressed / validly made"
+      original: 22
+      why: "반대의 특별 규칙이 없다면 법이 유효하게 만들어졌어도 당사자가 아직 모를 수 있습니다. 그 법이 행동을 이끄는 데 성공했는지는 또 다른 문제입니다."
     - page: 32
       print: 불복종하기보단 복종
       read: 불복종할 때보다 더 자주 복종
@@ -49,18 +83,54 @@
 - number: 3
   title: 법의 다양성
   items:
+    - page: 39
+      print: "법적 “힘”이나 “효과”"
+      read: "법적 ‘효력’이나 ‘효과’"
+      source: "legal ‘force’ or ‘effect’"
+      original: 28
+      why: "흠이 있는 유언장으로 권리와 의무가 생기는지를 묻습니다. 뒤의 ‘무효’는 a nullity입니다. 유언자를 처벌한다는 말이 아닙니다."
+    - page: 41
+      print: "상급 법원에 의해 무효로 확정되기 전까지는"
+      read: "상급 법원이 그 결정이 유효하지 않음을 확인하기 전까지는"
+      source: "until a superior court certifies its invalidity"
+      original: 30
+      why: "하트는 관할을 벗어난 결정에도 당분간 법적 권위를 인정할 이유를 묻습니다. 유언의 흠과 같은 결과가 즉시 생긴다고 단정하지 마세요."
+    - page: 42
+      print: "집행되어야 할 법적으로 실효적인 명령"
+      read: "법적으로 효력이 있어 집행될 명령"
+      source: "a legally effective order … which will be enforced"
+      original: 30
+      why: "당사자 사이에서 그 명령이 어떤 지위를 갖는지를 말합니다. 제6장의 실효성, 곧 대체로 잘 지켜지는지와는 다릅니다."
+    - page: 42
+      print: "취소되거나 “폐기되는(quashed)” 것을 면할 수 없다"
+      read: "취소되거나 ‘파기될’ 수 있다"
+      source: "is liable to be set aside or ‘quashed’"
+      original: 30
+      why: "관할권 흠결을 이유로 파기할 수 있다는 말입니다. 상소하면 반드시 파기된다는 뜻도, 내용상 오류로 결론을 번복한다는 뜻도 아닙니다."
     - page: 43
       print: 무효 선언을 면할 수 없게
-      read: 무효로 선언될 수 있게
+      read: 유효하지 않다고 선언될 수 있게
       source: liable to be declared invalid
       original: 31
-      why: 무효 선언이 가능하다는 것과 반드시 선언된다는 것은 다릅니다. 앞의 하급법원 결정 사례를 다시 보세요.
+      why: 앞에는 곧바로 무효가 되는 경우(a nullity), 뒤에는 유효하지 않다고 선언될 수 있는 경우가 나옵니다. 두 결과를 구별하는 말과 가능성을 나타내는 말을 모두 살려 읽으세요.
+    - page: 44
+      print: "증여, 혹은 혼인"
+      read: "증여, 유언 혹은 혼인"
+      source: "gifts, wills, or marriages"
+      original: 32
+      why: "열거에서 빠진 유언을 되살리면 39쪽의 문서가 어떤 조건에서 법적 행위로 성립하는지가 다시 보입니다."
     - page: 47
       print: 규칙이 유지하고자
       read: 그 제재가 유지하고자
       source: it was designed to maintain
       original: 35
       why: 여기서 it은 제재를 가리킵니다. 제재를 빼고도 그것이 뒷받침하던 행위 기준을 따로 말할 수 있는지가 쟁점입니다.
+    - page: 47
+      print: "본질적 요건에 합치하는 행위를 하지 않는 것이 무효를 필함하지(entail) 않는다면"
+      read: "본질적 요건을 지키지 않아도 무효가 반드시 따르는 것이 아니라면"
+      source: "if failure to comply … did not entail nullity"
+      original: 35
+      why: "하트는 우연히 한 번 무효가 되지 않은 사건을 가정하지 않습니다. 요건을 갖추지 않아도 언제나 효과가 생긴다면 그것을 필수 요건이라고 할 수 있을까요?"
     - page: 59
       print: 차례가 왔을 때
       read: 다시
@@ -88,6 +158,20 @@
       source: he may have had
       original: 54
       why: 새 왕이 첫 지시 직후 죽는 경우입니다. 입법할 권리가 실제로 있었다는 전제에서 출발하나요, 아니면 복종을 한 번도 받지 않고도 입법할 권리가 있을 가능성을 시험하나요?
+    - page: 74
+      kind: 독해 주의
+      print: "규칙의 내적 측면"
+      read: "‘내적’이라는 말은 무엇을 꾸미는가?"
+      source: "internal aspect of rules"
+      original: 56
+      why: "규칙에 참여하는 사람들이 행동 양식을 비판의 기준으로 삼는다는 점입니다. 이를 관찰하는 사람도 규칙에 그런 측면이 있다고 기술할 수 있습니다."
+    - page: 79~80
+      kind: 독해 주의
+      print: "결과를 묵인함으로써"
+      read: "무엇을 수용하고 무엇을 묵인하는가?"
+      source: "acceptance / acquiescence"
+      original: 61
+      why: "공직자가 입법 권위를 부여하는 규칙을 받아들이는 일과 시민이 그 결과에 따르는 일을 구별하세요. 시민이 모두 같은 이유로 복종한다고 가정할 필요가 있나요?"
     - page: 82
       print: 그 적용에 있어서는 시간을 넘어선다
       read: 가리키는 범위에서는 어떤 의미로 시간의 제약을 받지 않을 수 있다
@@ -100,6 +184,32 @@
       source: whenever he lived
       original: 63
       why: 입법자가 살아 있을 때까지만 존중한 규칙이라면 그가 죽은 뒤에도 그의 법이 남는다는 설명에 어떤 문제가 생길까요?
+    - page: 89
+      kind: 독해 주의
+      print: "유효하지 않으며 … 무효이고"
+      read: "같은 제한을 어떻게 두 번 설명하는가?"
+      source: "no law … shall be valid / shall be void"
+      original: "68~69"
+      why: "렉스의 입법 권능에 한계를 둔 사례입니다. 여기서는 두 표현이 같은 제한을 가리킵니다. 무효라는 결과와 렉스가 별도의 책무를 어겼다는 판단도 구별해 보세요."
+    - page: 92
+      print: "법적으로 무효라고 선언될"
+      read: "법적으로 유효하지 않다고 선언될"
+      source: "declared legally invalid"
+      original: 72
+      why: "법원은 헌법적 제한과 충돌하는 범위에서 입법의 유효성을 부정할 수 있습니다. 법률 전체가 언제나 처음부터 효과를 잃는다고 보아야 할까요?"
+    - page: 93
+      kind: 독해 주의
+      print: "무효로 선언되어 왔다 … 무효로 선언할 수 있는 관할권"
+      read: "각각 유효하지 않다고 선언한 경우와 그렇게 선언할 권한이 없는 경우"
+      source: "declared invalid / to declare it invalid"
+      original: 72
+      why: "법률의 내용이 헌법과 충돌하는지와 법원에 그것을 심사할 권한이 있는지를 따로 물어 보세요."
+    - page: 95
+      print: "법률을 무효로 선언할 것이다"
+      read: "법률이 유효하지 않다고 선언할 것이다"
+      source: "declare the Acts of the ordinary legislature invalid"
+      original: 74
+      why: "통상적 입법부의 권능을 헌법이 제한하는 경우를 다룹니다. 곧이어 유권자 집단을 더 높은 입법부로 볼 수 있는지 묻습니다."
     - page: 98
       print: 하나의 유권자로서의 자기 자신
       read: 유권자 집단으로서의 자기 자신
@@ -109,6 +219,20 @@
 - number: 5
   title: 일차적 규칙과 이차적 규칙의 결합으로서의 법
   items:
+    - page: 105
+      kind: 독해 주의
+      print: "의무를 부과"
+      read: "행위를 요구하는가, 법적 지위를 바꿀 수 있게 하는가?"
+      source: "impose duties / confer powers"
+      original: 81
+      why: "제3장의 형사법과 유언을 떠올려 보세요. 권한을 행사한 결과로 의무가 생길 수 있어도 권한을 부여하는 규칙 자체가 그 행위를 명하는 것은 아닙니다."
+    - page: 107
+      kind: 독해 주의
+      print: "할 수밖에 … 책무가 있었다"
+      read: "두 문장은 무엇이 다르기에 하나만 참일 수 있는가?"
+      source: "was obliged / had an obligation"
+      original: 82
+      why: "돈을 넘긴 동기를 설명하는 데 충분한 사정이 그에게 돈을 넘기라고 요구할 근거도 되는지 묻습니다. duty와 obligation을 서로 가르는 사례가 아닙니다."
     - page: 109
       print: 현역에 복무할
       read: 병역을 위해 출두할
@@ -134,6 +258,13 @@
       source: powers conferred
       original: 96
       why: 105쪽의 의무 부과와 권한 부여를 대조하세요. 변경규칙이 입법할 권한을 준다면 그 권한을 행사할 의무까지 지우는 것일까요?
+    - page: 122
+      kind: 독해 주의
+      print: "법의 효력"
+      read: "공인된 목록에 실렸다는 사실로 무엇이 확인되는가?"
+      source: "legal validity"
+      original: 95
+      why: "이 체계의 규칙으로 셀 수 있다는 판단의 출발입니다. 목록만 보고 얼마나 자주 지켜지는지 알 수는 없습니다."
 - number: 6
   title: 법체계의 토대
   items:
@@ -143,6 +274,46 @@
       source: habitually obey no one
       original: 100
       why: 여기서는 하트가 비판해 온 주권자 모형을 다시 소개합니다. 한 번의 복종만으로도 주권자의 지위를 잃는다는 모형은 아닙니다.
+    - page: 132~133
+      kind: 독해 주의
+      print: "효력 있는"
+      read: "이 체계의 규칙으로 셀 수 있는가?"
+      source: "valid / validity"
+      original: 103
+      why: "승인규칙이 제시하는 검사를 통과했다는 뜻으로 ‘유효하다’고 읽어 보세요. 어떤 권리나 의무가 생기는지, 당사자가 실제로 따르는지를 곧바로 답해 주지는 않습니다."
+    - page: 133
+      kind: 독해 주의
+      print: "실효성 … 노후화의 규칙"
+      read: "지켜지지 않으면 언제 유효하지 않게 되는가?"
+      source: "efficacy / rule of obsolescence"
+      original: 103
+      why: "행동을 요구하는 개별 규칙이 대체로 지켜지는지 묻습니다. 오랫동안 지켜지지 않은 규칙을 제외하는 규준을 승인규칙이 포함한다면 그때는 준수 여부가 유효성 판단에 들어옵니다."
+    - page: 134
+      kind: 독해 주의
+      print: "일반적 실효성"
+      read: "전제하는 것과 진술하는 것은 같은가?"
+      source: "presuppose / mean"
+      original: 104
+      why: "어떤 규칙이 유효하다고 말하면서 보통 체계가 대체로 작동한다고 전제합니다. 그렇다고 그 사람이 체계의 작동 여부를 보고한 것일까요?"
+    - page: 135
+      print: "효력 있음이나 없음"
+      read: "유효한지 여부"
+      source: "validity or invalidity"
+      original: 105
+      why: "법관과 사인이 같은 규칙을 유효하다고 말할 수 있습니다. 둘의 판단이 충돌할 때 누가 최종적으로 결정하는지가 그 말의 뜻까지 바꿀까요?"
+    - page: 136
+      kind: 독해 주의
+      print: "최고의 규준 … 궁극적 규칙"
+      read: "어느 규준이 앞서는가? 검사는 어디서 끝나는가?"
+      source: "supreme criterion / ultimate rule"
+      original: 106
+      why: "최고성은 충돌하는 규준 사이의 서열입니다. 궁극성은 그 규준들을 제공하는 규칙을 다시 상위 규칙으로 검사하지 않는다는 말입니다. 어느 쪽도 입법권의 무제한성을 뜻하지 않습니다."
+    - page: 139
+      print: "유효할 수도 없고 무효일 수도 없다"
+      read: "유효하다거나 유효하지 않다고 할 수 없다"
+      source: "neither be valid nor invalid"
+      original: 109
+      why: "궁극적 승인규칙에는 같은 유효성 검사를 다시 적용할 수 없다는 뜻입니다. 유언처럼 무효라거나, 제3의 효력 상태에 있다는 뜻이 아닙니다. 367쪽 주석의 ‘유효 혹은 무효’도 함께 보세요."
     - page: 140
       kind: 독해 주의
       print: 그 의미는 (대체적으로)
@@ -162,15 +333,40 @@
       source: not the less factual because
       original: 121
       why: 두 법체계가 생겼다는 진술이 사실 진술일 수 없다는 이의를 막는 문장입니다. 독립을 뒷받침하는 증거는 그다음 문장에서 찾아보세요.
+    - page: 154
+      print: "법원은 이를 무효라 선언하였다"
+      read: "법원은 이 조치가 유효하지 않다고 선언하였다"
+      source: "the courts declared invalid"
+      original: 122
+      why: "입법부와 법원이 입법 권능의 한계를 다르게 보았습니다. 다음 쪽에서 무엇이 추가로 다투어지는지 보세요."
+    - page: 155
+      print: "특별법원을 창설하는 입법은 무효이며 따라서 특별법원의 판단 역시 법적으로 무효"
+      read: "특별법원을 설치한 법률은 유효하지 않으며 그 법원의 판결은 법적으로 무효"
+      source: "invalid and their judgments a legal nullity"
+      original: 122
+      why: "일반법원이 내린 두 판단입니다. 첫째는 입법이 규준을 충족했는지, 둘째는 특별법원의 판결이 법적 효과를 내는지를 다룹니다. ‘따라서’는 원문에 없습니다."
 - number: 7
   title: 형식주의와 규칙회의주의
   items:
+    - page: 171
+      kind: 독해 주의
+      print: "법적 효력의 규준"
+      read: "선례를 유효한 법의 근거로 인정하면 내용도 확정될까?"
+      source: "criterion of legal validity"
+      original: 134
+      why: "선례를 법의 원천으로 인정한다는 말과 앞선 판결의 어느 부분이 다음 사건을 구속하는지에 합의했다는 말은 다릅니다."
     - page: 178
       print: 본래 틀리기 쉽다
       read: 본성상 틀릴 수 있다
       source: inherently fallible
       original: 140
       why: 판사가 실제로 규칙을 따랐는지 확인하는 경험적 검사가 실패할 가능성과 자주 실패한다는 주장을 구별하세요. 이어지는 부정이 어느 쪽에 걸리나요?
+    - page: 179
+      print: "법적 영향력"
+      read: "법적 효과"
+      source: "legal effect"
+      original: 141
+      why: "최고법원 결정도 입법으로 그 효과를 잃을 수 있습니다. 판결이 다른 사람의 견해에 미친 영향까지 사라진다는 말이 아닙니다."
     - page: 186
       print: 예측과는 무관한 규칙의 면모
       read: 규칙의 비예측적 측면
@@ -178,11 +374,17 @@
       original: 147
       why: 체스의 비숍을 어떻게 움직여야 한다는 기준은 그 자체로 예측이 아닙니다. 그렇다고 그 기준이 행마를 예측할 근거가 되지 못하는 것은 아닙니다.
     - page: 187
-      print: 즉 효력 있는
-      read: 따라서 효력 있는
-      source: and so of the ultimate criteria
+      print: 승인규칙, 즉 효력 있는
+      read: 승인규칙의 불확실성, 따라서 유효한
+      source: and so of the ultimate criteria … valid rules of law
       original: 148
       why: 승인규칙이 불확실하므로 그 규칙에서 얻는 궁극적 규준도 불확실해진다는 연결입니다. 승인규칙 하나가 여러 규준을 제시할 수 있습니다.
+    - page: 188
+      print: "후임자들의 법적 권능"
+      read: "후임 의회의 입법 권능"
+      source: "legislative competence of its successors"
+      original: 149
+      why: "다음 의회가 유효하게 입법할 수 있는 범위입니다. 뒤에 오는 의원 개인의 능력을 묻지 않습니다."
     - page: 192
       print: 법의 대부분의 영역
       read: 법의 광범위한 영역
@@ -198,6 +400,19 @@
       source: internal aspect of rules
       original: 155
       why: 기준을 쓰는 사람이 취하는 관점과 그 사용에서 드러나는 규칙의 특징을 구별하세요. 이 문장에서 하트가 되짚는 것은 후자입니다.
+    - page: 198
+      print: "지역적 체계"
+      read: "국내법체계"
+      source: "municipal systems"
+      original: 156
+      why: "국내법체계와 국제법을 대조할 때 쓰는 말입니다. 제1장 7쪽, 제10장 295쪽과 이어 읽으세요."
+    - page: 199
+      kind: 독해 주의
+      print: "유효한 법이 아니다"
+      read: "누구의 주장을 소개하는가?"
+      source: "not valid law"
+      original: 156
+      why: "도덕적 원리와 충돌하는 법은 법의 자격을 잃는다는 견해입니다. 제9장 236쪽의 ‘효력’과 같은 질문입니다. 이를 곧바로 하트의 결론으로 읽지 마세요."
     - page: 201
       print: 정의나 부정의
       read: 정의나 공정성
@@ -210,6 +425,13 @@
       source: in that
       original: 161
       why: 실제 위반자만 공정한 재판 뒤에 처벌했다는 것이 집행을 그렇게 평가한 근거입니다. 집행이 정의롭다는 평가에서 재판의 공정성을 추론하지 않습니다.
+    - page: 222
+      kind: 독해 주의
+      print: "법적 결과"
+      read: "입법이 곧바로 낳는 효과인가, 뒤따를 수 있는 변화인가?"
+      source: "legal effect / eventual effect"
+      original: 177
+      why: "입법으로 법적 지위가 바뀌어도 그날 사람들의 도덕적 평가까지 바뀌지는 않습니다. 입법이 훗날 그런 평가에 영향을 줄 가능성과 구별하세요."
     - page: 223
       print: 만들어지거나 변경
       read: 만들어지거나 폐지
@@ -219,12 +441,26 @@
 - number: 9
   title: 법과 도덕
   items:
+    - page: 236
+      kind: 독해 주의
+      print: "그 효력을 지니려면"
+      read: "무엇을 충족해야 유효한 법인가?"
+      source: "if it is to be valid"
+      original: 186
+      why: "자연법론의 한 입장을 소개하는 조건문입니다. 사람들이 그 법을 잘 따르기 위한 조건을 말하는 것이 아닙니다."
     - page: 243
       print: 인간의 생존에 관한 사실은 그저 가변적인 우연적 사실이지만
       read: 일반적으로 사람들이 살기를 원한다는 것은 달리 될 수도 있는 우연한 사실이라고
       source: a mere contingent fact which could be otherwise
       original: 192
       why: 무엇이 우연한지 뒤의 절까지 묶어 읽으세요. 인간이 생존한다는 사실과 생존을 원한다는 사실을 서로 대립시키는 문장이 아닙니다.
+    - page: 247
+      kind: 독해 주의
+      print: "대략적인 평등"
+      read: "무엇에서 서로 비슷하다는 뜻인가?"
+      source: "approximate equality"
+      original: 195
+      why: "어느 한 사람도 혼자 힘으로 다른 사람들을 계속 지배할 수 없다는 경험적 전제입니다. 모두를 동등하게 대우해야 한다는 정의 원칙과 구별하세요."
     - page: 251
       print: 성공적이지 않을 수 있으며
       read: 성공할 수 없으며
@@ -237,15 +473,47 @@
       source: accepted standards of behaviour
       original: 201
       why: 바로 앞의 자발적 수용과 연결됩니다. 불복종의 결과를 예측할 수 있느냐와 규칙을 단지 예측으로만 보느냐를 나누어 읽으세요.
+    - page: 257
+      kind: 독해 주의
+      print: "법적 효력의 궁극적 규준"
+      read: "도덕이 법의 유효성 규준에 들어갈 수도 있는가?"
+      source: "ultimate criteria of legal validity"
+      original: 204
+      why: "특정 체계가 도덕적 가치를 법의 식별 기준으로 삼는 경우를 다룹니다. 모든 법이 반드시 도덕에 맞아야 한다는 명제와 비교하세요."
+    - page: 263
+      kind: 독해 주의
+      print: "따라서 무효"
+      read: "여기서는 무엇으로부터 무효를 이끌어 내는가?"
+      source: "therefore void"
+      original: 208
+      why: "자연법 위반을 이유로 법률을 무효라 보아야 하는지 묻는 대목입니다. 이곳에는 실제로 ‘따라서’가 있습니다. 266쪽과 대조하세요."
     - page: 266
       print: 무효이며 따라서 복종해서는 안
-      read: 무효이며 복종해서는 안
+      read: 유효하지 않으며 복종해서는 안
       source: invalid and ought not to be obeyed
       original: 211
-      why: 두 판단을 나란히 적은 문장입니다. 무효라는 판단에서 불복종해야 한다는 결론을 이끌어 내려면 따로 어떤 전제가 필요할까요?
+      why: 벤담과 오스틴이 우려한 성급한 판단 두 가지입니다. 원문은 두 판단을 나란히 놓습니다. ‘따라서’를 넣으면 유효성 판단에서 불복종의 결론이 따라오는 것으로 읽힙니다.
+    - page: 266
+      print: "성급한 판단을 내릴 것"
+      read: "성급한 판단을 내릴 수도 있을 것"
+      source: "might"
+      original: 211
+      why: "두 사람이 우려한 위험을 서술합니다. 사람들이 반드시 그렇게 판단하리라는 예측은 아닙니다."
+    - page: 267
+      print: "법의 무효와 법의 부도덕함"
+      read: "법이 유효하지 않다는 것과 법이 부도덕하다는 것"
+      source: "invalidity … immorality"
+      original: 211
+      why: "하트는 이 구별을 허용하는 법 개념을 택할 실천적 이유를 묻습니다. 법을 평가하는 일과 법에 복종할지 판단하는 일도 구별해 보세요."
 - number: 10
   title: 국제법
   items:
+    - page: 276
+      print: "모든 규칙이 책무나 의무를 발생시키지 않는다"
+      read: "모든 규칙이 책무나 의무를 발생시키는 것은 아니다"
+      source: "not all rules"
+      original: 218
+      why: "책무를 발생시키지 않는 규칙도 있다는 말입니다. 어떤 규칙도 책무를 발생시키지 않는다고 읽으면 바로 다음 문장과 충돌합니다."
     - page: 278
       print: 위험성을 동반하며
       read: 위험성을 동반할 수 있으며
@@ -258,6 +526,19 @@
       source: equally well
       original: 230
       why: 선택지가 많다는 사실보다 어느 것을 골라도 같은 목적을 달성할 수 있다는 점에 무게가 있습니다.
+    - page: 295
+      print: "지역적 법"
+      read: "국내법"
+      source: "municipal law"
+      original: 235
+      why: "국제법에도 국내법과 같은 식별 장치가 있는지 묻습니다. 지방의 법을 비교 대상으로 삼는 것이 아닙니다."
+    - page: 295~296
+      kind: 독해 주의
+      print: "효력 혹은 ‘구속력’"
+      read: "하나의 물음에 두 가지 답을 하는가?"
+      source: "validity or ‘binding force’"
+      original: 235
+      why: "규칙을 실제로 수용한다는 답과 체계의 어떤 규준에 비추어 유효하다는 답을 비교하세요. 두 낱말을 나란히 썼다는 사실만으로 두 물음의 차이가 사라지지는 않습니다."
     - page: 296
       print: 새로운 시각에서
       read: 새로운 의미에서

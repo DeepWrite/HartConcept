@@ -51,7 +51,9 @@ permalink: /reading-guides/
 
 {% for work in site.data.readings %}
 {% assign lesson = site.data.schedule | where: 'chapter', work.chapter | first %}
-<p class="reading-entry"><a href="{{ lesson.path | relative_url }}#reading"><strong>제{{ work.chapter }}장 · {{ work.focus }}</strong></a><br>{{ work.author }}, “{{ work.title }}” · 공통 발췌본 {{ work.sheet }}쪽 · 후기 {{ work.postscript }}</p>
+<p class="reading-entry"><a href="{{ lesson.path | relative_url }}#reading"><strong>{{ lesson.date }} · 제{{ work.chapter }}장 · {{ work.focus }}</strong></a><br>{{ work.author }}, “{{ work.title }}” · 공통 발췌본 {{ work.sheet }}쪽 · 후기 {{ work.postscript }}</p>
 {% endfor %}
 
-한국어 발췌본은 겨울 006강좌 [eTL](https://myetl.snu.ac.kr/)에서 별도로 안내합니다. 본문에 표시한 쪽수는 박영사판, 각 문헌의 발췌 범위는 해당 영문판 기준입니다.
+**후기 314~315쪽**에서 제9장의 질문으로 돌아갑니다. 법관들이 어느 규준을 쓰는지는 사실의 문제입니다. 그렇다면 그 규준을 적용할 때도 사실만 확인하면 될까요? **325~326쪽**에서는 제6장의 상속 사건을 떠올리세요. 이번 사건에서 밀려난 원리와 규칙이 다른 사건에서 다시 쓰일 수 있는지, 드워킨과 하트의 답을 나란히 적어 보세요. [후기 교정표]({{ '/texts/' | relative_url }}#postscript)
+
+**원문 번역**은 겨울 006강좌 [eTL](https://myetl.snu.ac.kr/) 공통 발췌본에 있습니다. 이곳의 문헌 소개와 질문은 **담당교수 해설**입니다. 교재 쪽수는 박영사판, 문헌별 서지의 발췌 범위는 해당 영문판 기준입니다.
