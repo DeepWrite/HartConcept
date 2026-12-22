@@ -245,6 +245,13 @@
       source: will probably take
       original: 85
       why: 크리켓에서 아웃이라고 선언할 때 보통 뒤따를 조치를 예상합니다. 그 조치가 반드시 이루어진다고 단언하는 것은 아닙니다.
+    - page: 112
+      kind: 독해 주의
+      print: "책무를 부담하는 사람"
+      read: "이 문장의 ‘책무’는 duty입니다."
+      source: "the person who owes the duty"
+      original: 87
+      why: "바로 다음 문단은 책무(obligation)를 끈에, 의무(duty)를 빚에 빗댑니다. 앞의 ‘책무’도 이 대응에 맞추면 ‘의무’입니다. 다만 이 문장에서 맞서는 것은 책무와 의무가 아니라, 요구되는 행동과 당사자가 하고 싶은 행동입니다."
     - page: 117
       kind: 독해 주의
       print: 일차적인 책무의 규칙들
