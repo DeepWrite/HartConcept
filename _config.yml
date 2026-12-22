@@ -1,22 +1,21 @@
-title: Hart, Concept of Law
-description: 서울대학교 고전에 길을 묻다 강좌 홈페이지
+title: 하트 『법의 개념』
+description: 서울대학교 고전에 길을 묻다 · 2026학년도 겨울계절학기 006 강좌
+lang: ko
 theme: just-the-docs
 baseurl: "/HartConcept"
-
-url: https://DeepWrite.github.io/
-
-aux_links:
-  SNU ETL: https://etl.snu.ac.kr
-
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock
-  - Lectures/
-  - 2025-07-25.md
-  - 2025-12-22.md
-  - hart-translation-sync-diff-2026-06-07.md
-  - hart-translation-sync-diff-2026-06-24.md
-  - qmd-transition-map-2026-06-02.md
-  - 2026-summer-syllabus-prep-2026-04-24.md
-  - TEX/
+url: https://write.jeyounson.com
+# Only student-facing winter material belongs in the Pages artifact.
+source: winter-2026
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: course
+      has_toc: false
+heading_anchors: false
+search:
+  heading_level: 3
+  rel_url: false
+sass:
+  sourcemap: never

@@ -1,0 +1,74 @@
+- date: 12/23 (수)
+  title: 오리엔테이션
+  note: 교재, 조별 발제, 평가와 일정 안내
+  path: /syllabus/
+- date: 12/25 (금)
+  title: 제1장 끈질긴 질문들
+  pages: 1~22
+  format: 녹화 강의
+  note: 법이 무엇인지 왜 거듭 묻는가?
+  path: /reading-guides/chapter-01-prep/
+- date: 12/28 (월)
+  title: 제2장 법, 명령, 그리고 지시
+  pages: 23~34
+  format: 일정 최종 협의
+  note: 강도의 지시와 법의 차이는 무엇인가?
+  path: /reading-guides/chapter-02-prep/
+- date: 12/30 (수)
+  title: 제3장 법의 다양성
+  pages: 35~64
+  format: 조별 발제 시작
+  note: 무효인 유언은 제재를 받은 것인가?
+  path: /reading-guides/chapter-03-prep/
+- date: 1/1 (금)
+  title: 제4장 주권자와 피치자
+  pages: 65~100
+  format: Zoom 09:00~11:45
+  note: 새 왕의 첫 법과 선왕의 법은 왜 유효한가?
+- date: 1/4 (월)
+  title: 제5장 일차적 규칙과 이차적 규칙의 결합으로서의 법
+  pages: 101~126
+  note: 모두가 따르는 사실은 따라야 할 이유인가?
+- date: 1/6 (수)
+  title: 제6장 법체계의 토대
+  pages: 127~156
+  note: 법원은 무엇을 근거로 법을 식별하는가?
+- date: 1/8 (금)
+  title: 제7장 형식주의와 규칙회의주의
+  pages: 157~194
+  note: 어려운 사건에서 판사는 법을 만드는가?
+- date: 1/11 (월)
+  title: 제8장 정의와 도덕
+  pages: 195~232
+  note: 나쁜 법도 공정하게 적용할 수 있는가?
+- date: 1/13 (수)
+  title: 제9장 법과 도덕
+  pages: 233~268
+  note: 법적 효력과 복종할 이유는 어떻게 다른가?
+- date: 1/15 (금)
+  title: 제10장 국제법
+  pages: 269~298
+  note: 국제법에도 승인규칙이 있는가?
+- date: 1/18 (월)
+  title: 후기 서론·제1~2절
+  pages: 299~317
+  format: Zoom 08:30~11:00
+  note: 법의 기준을 둘러싼 논쟁과 연성 실증주의
+- date: 1/20 (수)
+  title: 후기 제3~6절
+  pages: 318~343
+  note: 하트는 규칙과 원리, 재량에 관한 비판에 어떻게 답했는가?
+- date: 1/22 (금)
+  title: 휴강
+  recess: true
+  note: 기말 소논문 집필일로, 수업 횟수에 포함하지 않습니다.
+- date: 1/25 (월)
+  title: 소규모 학술대회 1
+  format: 후보일
+  note: ‘나의 법 개념’ 소논문 발표와 토론
+  path: /final-paper/
+- date: 1/27 (수)
+  title: 소규모 학술대회 2
+  format: 후보일 · 학사 확인 필요
+  note: ‘나의 법 개념’ 소논문 발표와 토론
+  path: /final-paper/

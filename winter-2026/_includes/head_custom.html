@@ -1,0 +1,19 @@
+<link rel="stylesheet" href="{{ '/assets/course.css' | relative_url }}">
+<link rel="icon" href="data:,">
+<script>
+  /* Preserve Korean words when Lunr trims punctuation. */
+  if (window.lunr) {
+    lunr.trimmer = function (token) {
+      return token.update(function (word) {
+        return word.replace(/^[^\w가-힣ㄱ-ㅎㅏ-ㅣ]+|[^\w가-힣ㄱ-ㅎㅏ-ㅣ]+$/g, '');
+      });
+    };
+    lunr.Pipeline.registerFunction(lunr.trimmer, 'courseTrimmer');
+    /* The theme listens for keyup, which mobile input and paste can omit. */
+    document.addEventListener('input', function (event) {
+      if (event.target.id === 'search-input' && !event.isComposing) {
+        event.target.dispatchEvent(new KeyboardEvent('keyup'));
+      }
+    });
+  }
+</script>

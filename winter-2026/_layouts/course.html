@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  {% include head.html %}
+  <body class="edition{% if page.url == '/' %} front{% endif %}">
+    <a class="skip-to-main" href="#main-content">본문으로 건너뛰기</a>
+    {% include icons/icons.html %}
+    <header class="mast">
+      <div class="imprint">
+        <a class="series" href="{{ '/' | relative_url }}"><span aria-hidden="true">§</span> 고전에 길을 묻다</a>
+        <span class="university">서울대학교</span>
+        <div id="main-header" class="lookup">{% include components/search_header.html %}</div>
+        <a class="etl" href="https://myetl.snu.ac.kr/">eTL</a>
+      </div>
+      <nav class="contents" aria-label="강좌 차례">
+        {% assign chapters = site.html_pages | where_exp: "p", "p.nav_order != nil" | sort: 'nav_order' %}
+        {% for entry in chapters %}
+          {% if entry.parent == nil and entry.url != '/archive/' %}
+            <a href="{{ entry.url | relative_url }}"{% if page.url == entry.url %} aria-current="page"{% elsif page.parent == entry.title %} class="section-current"{% endif %}>{{ entry.short | default: entry.title }}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </header>
+    <main class="leaf" id="main-content">
+      {% if page.parent == '장별 강독 가이드' %}
+        <nav class="running-title" aria-label="가이드 차례">
+          <a href="{{ '/reading-guides/' | relative_url }}">장별 강독 가이드</a>
+          {% for guide in chapters %}
+            {% if guide.parent == page.parent %}
+              <a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>제{{ guide.nav_order }}장</a>
+            {% endif %}
+          {% endfor %}
+        </nav>
+      {% endif %}
+      {{ content }}
+    </main>
+    <footer class="colophon">
+      <a href="{{ '/' | relative_url }}">하트 『법의 개념』</a>
+      <span>2026 겨울계절학기 · 006</span>
+      <a href="{{ '/archive/' | relative_url }}">이전 강좌</a>
+    </footer>
+    {% include components/search_footer.html %}
+  </body>
+</html>

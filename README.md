@@ -1,10 +1,16 @@
 # HartConcept
 
-`HartConcept` is the public release surface for the SNU classics-reading course
-on H. L. A. Hart's *The Concept of Law* and for the class-facing Korean teaching
-translation used during the course window.
+`HartConcept` is the public release surface for the SNU classics-reading course on H. L. A. Hart's *The Concept of Law*.
 
-## Current Public Surface
+## 2026 Winter · E11.104-006
+
+Only `winter-2026/` is the Jekyll source. Edit the dates in `winter-2026/_data/schedule.yml` and selective instructor reading suggestions in `winter-2026/_data/corrections.yml`. Use the Parkyoungsa 2026 edition for Korean page numbers. The suggestions are not official publisher errata. Do not sync the summer translation or its automated errata into this edition.
+
+Run `bundle exec jekyll build` and `ruby .github/check-course.rb` from the repository root. The check runs in CI and before Pages upload. Review new routes and assets explicitly in that check. Preview with `bundle exec jekyll serve` at `/HartConcept/`. Pushing to main triggers deployment; release is a separate decision.
+
+The summer 002 tree is preserved at commit `0538673c321c26564b893aa7ed0a60c5a4caec64` (local tag `summer-2026-002`). Use a separate checkout for historical builds, not a second public copy. The winter archive page only describes the previous course. Exclusion from Pages does not restrict access to files already in a public Git history.
+
+## Historical Summer Surface (outside the winter build)
 
 - Temporary original / translation publication pages:
   `08-book-original.md`, `09-book-translation.md`, `OriginalText/`,

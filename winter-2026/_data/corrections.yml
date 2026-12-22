@@ -1,0 +1,81 @@
+- number: 1
+  title: 끈질긴 질문들
+  items:
+    - page: 10
+      print: 다른 어떤 면모보다도
+      read: 여러 면모 가운데
+      source: this aspect among others
+      original: 7
+      why: 강제라는 면모도 있다는 말과 그것이 가장 두드러진다는 말은 다릅니다. 여기서 하트가 상대 이론에 어디까지 양보하는지 살펴보세요.
+    - page: 14
+      print: 극장이 매주 규칙적으로 붐빈다
+      read: 사람들이 매주 극장에 다닌다
+      source: regular resort to the cinema
+      original: 10
+      why: 비교할 것은 사람들의 반복 행동입니다. 매주 다른 관객으로 극장이 붐벼도 같은 사람들에게 습관이 생겼다고 할 수 있을까요?
+    - page: 22
+      print: 지역적 법체계
+      read: 국내법체계
+      source: municipal legal system
+      original: 17
+      why: 국제법과 대조되는 한 나라의 법체계를 말합니다. 한 나라 안의 지역별 제도를 비교하는 대목이 아닙니다.
+- number: 2
+  title: 법, 명령, 그리고 지시
+  items:
+    - page: 25
+      print: 진술해야 한다
+      read: 진술했다
+      source: we have not hesitated
+      original: 18
+      why: 오스틴의 견해가 모호할 때 저자 자신이 어떤 방식으로 이론을 재구성했는지 밝히는 대목입니다. 독자에게 요구하는 작업과 구별하세요.
+    - page: 26
+      print: 택할 만한 행위가 되지 않도록
+      read: 훨씬 덜 택할 만한 행위가 되도록
+      source: a substantially less eligible
+      original: 19
+      why: 위협은 직원이 돈을 지키는 선택을 전보다 불리하게 만듭니다. 그렇다고 선택지가 사라지거나 강도가 이미 성공한 것은 아닙니다.
+    - page: 32
+      print: 불복종하기보단 복종
+      read: 불복종할 때보다 더 자주 복종
+      source: more often obeyed than disobeyed
+      original: 23
+      why: 복종의 동기가 아니라 빈도를 비교합니다. 누구의 행동을, 얼마나 많은 지시에 관해 비교하는지도 함께 표시하세요.
+    - page: 33
+      print: 위협에 의해 뒷받침된 지시
+      read: 위협에 의해 뒷받침된 일반적 지시
+      source: general orders backed by threats
+      original: 25
+      why: 한 나라에서 여러 사람이나 단체가 지시하는 경우를 말하는 문장입니다. 앞에서 모형에 더한 일반성이라는 조건이 여기에도 남아 있습니다.
+- number: 3
+  title: 법의 다양성
+  items:
+    - page: 43
+      print: 무효 선언을 면할 수 없게
+      read: 무효로 선언될 수 있게
+      source: liable to be declared invalid
+      original: 31
+      why: 무효 선언이 가능하다는 것과 반드시 선언된다는 것은 다릅니다. 앞의 하급법원 결정 사례를 다시 보세요.
+    - page: 47
+      print: 규칙이 유지하고자
+      read: 그 제재가 유지하고자
+      source: it was designed to maintain
+      original: 35
+      why: 여기서 it은 제재를 가리킵니다. 제재를 빼고도 그것이 뒷받침하던 행위 기준을 따로 말할 수 있는지가 쟁점입니다.
+    - page: 59
+      print: 차례가 왔을 때
+      read: 다시
+      source: in its own turn
+      original: 45
+      why: 하급자의 지시도 다시 주권자의 지시에 근거해야 한다는 뜻입니다. 누가 먼저 지시할 차례인지를 말하지 않습니다.
+    - page: 62
+      print: 결정적이라고 여길 증거는
+      read: 증거의 중요한 일부로 여길 것은
+      source: a material part
+      original: 47
+      why: 장군이 그 작업을 원했다고 추론할 때 중요한 근거 하나가 곧 결론을 확정하는 증거는 아닙니다.
+    - page: 62
+      print: 충분한 시간을 두고 숙고했지만
+      read: 숙고할 시간이 있었으며
+      source: had time to consider
+      original: 47
+      why: 생각할 기회가 있었다는 사실과 실제로 숙고했다는 사실을 구별해야 장군의 침묵에서 무엇을 추론할 수 있는지 따질 수 있습니다.
