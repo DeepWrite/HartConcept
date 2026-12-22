@@ -121,10 +121,14 @@ body.edition { margin: 0; color: var(--ink); background: var(--paper); font: 16p
 .leaf table { display: table; min-width: 0; width: 100%; border-collapse: collapse; margin: 12px 0 26px; border-top: 1px solid var(--ink); box-shadow: none; }
 .leaf th, .leaf td { font: 16px/1.6 var(--ui); font-size: 16px !important; padding: 12px 8px; min-width: 0; background: transparent; border: 0; border-bottom: 1px solid var(--line); }
 .leaf th { color: var(--rubric); font-weight: 650; }
+.editorial-note { border-top: 3px double var(--ink); border-bottom: 1px solid var(--line); margin: 30px 0 0; padding: 22px 0; }
+.leaf .editorial-note h2 { margin: 0 0 16px; }
+.editorial-note p:last-child { margin-bottom: 0; }
 .corrections { margin: 36px 0; }
 .correction { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 14px; padding: 19px 0; border-top: 1px solid var(--line); }
 .folio { color: var(--rubric); font: 600 16px/2 var(--ui); }
-.folio small { display: block; font: 13px/1.65 var(--ui); }
+.folio small, .folio a { display: block; font: 13px/1.65 var(--ui); }
+.course-term { font: 14px/1.65 var(--ui); color: var(--rubric); white-space: nowrap; }
 .before { color: var(--muted); }
 .change strong { color: var(--link); }
 .source-phrase { font: 16px/1.5 var(--book); color: var(--muted); }

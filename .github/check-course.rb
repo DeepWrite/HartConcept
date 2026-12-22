@@ -24,6 +24,7 @@ corrections.zip(lessons).each do |chapter, lesson|
   abort "Out-of-order corrections" unless items.map { |i| i["page"].to_i } == items.map { |i| i["page"].to_i }.sort
   items.each do |item|
     abort "Incomplete correction in #{lesson['title']}" if item.values_at("page", "print", "read", "original", "source", "why").any? { |v| v.to_s.strip.empty? }
+    abort "Unknown correction kind" unless [nil, "강의 지정어", "독해 주의"].include?(item["kind"])
     abort "Wrong chapter for page #{item['page']}" unless item["page"].to_s.split("~").all? { |p| (first..last).cover?(Integer(p)) }
   end
 end
@@ -44,6 +45,10 @@ Dir.chdir("_site") do
 
   pages = paths.to_h { |path| [base + path, File.read("#{path.delete_prefix('/')}index.html")] }
   timetable = pages.fetch("#{base}/")
+  text_page = pages.fetch("#{base}/texts/")
+  terms = corrections.sum { |chapter| chapter["items"].count { |item| item["kind"] == "강의 지정어" } }
+  abort "Missing translation policy" unless text_page.include?('id="policy"')
+  abort "Check course terms" unless terms.positive? && text_page.scan('class="course-term"').size == terms
   abort "Check extra reading count" unless timetable.scan('class="extra-reading"').size == readings.size
   lessons.each do |lesson|
     number = lesson.fetch("chapter")
