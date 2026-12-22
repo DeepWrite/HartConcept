@@ -91,7 +91,7 @@
       why: "흠이 있는 유언장으로 권리와 의무가 생기는지를 묻습니다. 뒤의 ‘무효’는 a nullity입니다. 유언자를 처벌한다는 말이 아닙니다."
     - page: 41
       print: "상급 법원에 의해 무효로 확정되기 전까지는"
-      read: "상급 법원이 그 결정이 유효하지 않음을 확인하기 전까지는"
+      read: "상급 법원이 그 결정을 유효하지 않다고 확인하기 전까지는"
       source: "until a superior court certifies its invalidity"
       original: 30
       why: "하트는 관할을 벗어난 결정에도 당분간 법적 권위를 인정할 이유를 묻습니다. 유언의 흠과 같은 결과가 즉시 생긴다고 단정하지 마세요."
@@ -131,6 +131,19 @@
       source: "if failure to comply … did not entail nullity"
       original: 35
       why: "하트는 우연히 한 번 무효가 되지 않은 사건을 가정하지 않습니다. 요건을 갖추지 않아도 언제나 효과가 생긴다면 그것을 필수 요건이라고 할 수 있을까요?"
+    - page: 52
+      kind: 독해 주의
+      print: "전자의 규칙"
+      read: "불복종이 있을 때 법원이 제재를 부과하도록 하는 규칙은 어느 쪽인가요?"
+      source: "these latter rules"
+      original: 39
+      why: "영어와 한국어에서 두 규칙을 소개하는 순서가 바뀝니다. 여기서 가리키는 것은 시민에게 행위 기준을 주는 규칙이 아니라 시민이 그 기준을 따르지 않을 때에 대비한 규칙입니다."
+    - page: 56
+      print: "공직자 자격의 입법자"
+      read: "공적 자격의 입법자"
+      source: "in his official capacity"
+      original: 42
+      why: "한 사람이 법을 만들고 그 법의 적용을 받기도 합니다. 57쪽 약속의 사례와 비교하세요. 제4장에서는 같은 구별이 공직에 있지 않은 유권자에게도 적용됩니다."
     - page: 59
       print: 차례가 왔을 때
       read: 다시
@@ -210,6 +223,12 @@
       source: "declare the Acts of the ordinary legislature invalid"
       original: 74
       why: "통상적 입법부의 권능을 헌법이 제한하는 경우를 다룹니다. 곧이어 유권자 집단을 더 높은 입법부로 볼 수 있는지 묻습니다."
+    - page: 96~97
+      print: "유권자 내지 입법자로서 공직자의 자격으로"
+      read: "유권자나 입법자로서 공적 자격으로"
+      source: "in their official capacity as electors or legislators"
+      original: "75~76"
+      why: "유권자가 공직자여야 하는 것은 아닙니다. 97쪽에서도 같은 뜻입니다. 누가 투표할 자격요건을 갖췄는지와 그 사람이 정해진 절차를 지켰는지를 따로 물어 보세요."
     - page: 98
       print: 하나의 유권자로서의 자기 자신
       read: 유권자 집단으로서의 자기 자신
@@ -219,6 +238,12 @@
 - number: 5
   title: 일차적 규칙과 이차적 규칙의 결합으로서의 법
   items:
+    - page: 104
+      print: "공직자의 자격에서 행하는 입법자"
+      read: "공적 자격으로 행위하는 입법자"
+      source: "legislators acting in their official capacity"
+      original: 80
+      why: "제3~4장의 가정을 되짚습니다. 사인과 입법자를 구별하는 것 자체에 흠이 있나요, 아니면 그 구별을 설명하려면 지시와 복종밖에 없던 모형에 무언가를 보태야 하나요?"
     - page: 105
       kind: 독해 주의
       print: "의무를 부과"
@@ -252,6 +277,13 @@
       source: "the person who owes the duty"
       original: 87
       why: "바로 다음 문단은 책무(obligation)를 끈에, 의무(duty)를 빚에 빗댑니다. 앞의 ‘책무’도 이 대응에 맞추면 ‘의무’입니다. 다만 이 문장에서 맞서는 것은 책무와 의무가 아니라, 요구되는 행동과 당사자가 하고 싶은 행동입니다."
+    - page: 115
+      kind: 독해 주의
+      print: "다른 사람들이 멈출 징후"
+      read: "신호를 보고 멈춰야 하는 사람은 누구인가요?"
+      source: "a sign that others will stop / a signal for them to stop"
+      original: 90
+      why: "‘남들이 멈출 것이다’는 예측입니다. 빨간불을 ‘나에게 멈추라는 신호’로 보고 멈출 이유로 삼는 것은 다른 일입니다."
     - page: 117
       kind: 독해 주의
       print: 일차적인 책무의 규칙들
@@ -334,6 +366,13 @@
       source: demanding action from him
       original: 115
       why: ‘그’에 강세가 있습니다. 자기에게 닥칠 불이익만 생각하는 사람도 그 규칙이 남에게 적용된다는 사실은 알 수 있습니다.
+    - page: 148
+      kind: 독해 주의
+      print: "공직자가 단지 사인 자격에 있을 때"
+      read: "공직자는 자기가 따르는 모든 규칙을 수용해야 하나요?"
+      source: "in their merely personal capacity"
+      original: 117
+      why: "공직 수행의 공통 기준으로 삼아야 할 규칙과 사인으로서 그저 지키면 되는 일차적 규칙을 구별합니다. 제4장 96~97쪽처럼 한 사람이 어떤 자격으로 행위하는지가 관건입니다."
     - page: 153
       print: 법체계의 존재에 관한 진술이기 때문이다
       read: 법체계들의 존재에 관한 진술이라고 해서 사실성이 줄지는 않는다
@@ -398,6 +437,13 @@
       source: a vast area of law
       original: 152
       why: 확실한 영역이 과반인지 계산하기보다, 그 안에 법원에 판단 권한을 부여한 규칙까지 포함된다는 점을 확인하세요.
+    - page: 192
+      kind: 독해 주의
+      print: "모든 규칙이 모든 논점과 관련해 의문스러운 것은 아니라는 점"
+      read: "어느 규칙에나 의문이 생길 수 있다는 말이 어디까지 미치나요?"
+      source: "not every rule is open to doubt on all points"
+      original: 152
+      why: "각 규칙에 의문스러운 지점이 있을 수 있어도 모든 규칙의 모든 지점이 다 의문에 열려 있을 수는 없습니다. 조금도 의문이 없는 규칙이 하나는 있어야 한다는 뜻일까요?"
 - number: 8
   title: 정의와 도덕
   items:
@@ -468,6 +514,12 @@
       source: "approximate equality"
       original: 195
       why: "어느 한 사람도 혼자 힘으로 다른 사람들을 계속 지배할 수 없다는 경험적 전제입니다. 모두를 동등하게 대우해야 한다는 정의 원칙과 구별하세요."
+    - page: 249
+      print: "권리와 책무의 범위를 변경할 능력"
+      read: "권리와 책무가 누구에게 귀속되는지를 바꿀 능력"
+      source: "capacity to alter the incidence"
+      original: 197
+      why: "물건을 팔면 소유권의 내용이 그대로여도 그 권리를 가진 사람이 달라집니다. 여기서 능력은 이런 변화를 일으키는 힘입니다."
     - page: 251
       print: 성공적이지 않을 수 있으며
       read: 성공할 수 없으며
@@ -480,6 +532,12 @@
       source: accepted standards of behaviour
       original: 201
       why: 바로 앞의 자발적 수용과 연결됩니다. 불복종의 결과를 예측할 수 있느냐와 규칙을 단지 예측으로만 보느냐를 나누어 읽으세요.
+    - page: 255
+      print: "자신을 지지하지 않아도 무방한 사람들"
+      read: "많은 사람들(중앙의 권력은 이들의 지지를 필요로 하지 않는다)"
+      source: "numbers with whose support it can dispense"
+      original: 202
+      why: "지지를 필요로 하지 않는 쪽은 권력입니다. 이 사람들이 실제로 반대한다거나 수적으로 과반이라는 뜻은 아닙니다. 이들의 지지 없이도 권력을 행사할 수 있다는 사실이 왜 위험할까요?"
     - page: 257
       kind: 독해 주의
       print: "법적 효력의 궁극적 규준"
