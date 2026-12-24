@@ -9,6 +9,9 @@ name: Deploy Jekyll site to Pages
 on:
   push:
     branches: ["main"]
+  # 12:04 KST after class, plus a retry for a missed turnover.
+  schedule:
+    - cron: "4 3,4 * 1,12 *"
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -22,15 +25,32 @@ permissions:
 # Allow one concurrent deployment
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  window:
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.check.outputs.publish }}
+    steps:
+      - name: Limit scheduled rebuilds to this winter
+        id: check
+        run: |
+          day=$(date -u +%F)
+          if [[ "$GITHUB_EVENT_NAME" != schedule || ( "$day" > 2026-12-22 && "$day" < 2027-02-01 ) ]]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
   # Build job
   build:
+    needs: window
+    if: needs.window.outputs.publish == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:

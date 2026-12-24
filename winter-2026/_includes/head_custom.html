@@ -1,5 +1,8 @@
 <link rel="stylesheet" href="{{ '/assets/course.css' | relative_url }}">
 <link rel="icon" href="data:,">
+{% if page.reading or page.layout == 'original-index' %}
+<meta name="robots" content="noindex, noarchive, nosnippet">
+{% endif %}
 <script>
   /* Preserve Korean words when Lunr trims punctuation. */
   if (window.lunr) {

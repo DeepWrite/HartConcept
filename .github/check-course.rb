@@ -2,6 +2,7 @@
 require "json"
 require "uri"
 require "yaml"
+require_relative "../winter-2026/_plugins/reading_window"
 
 base = YAML.safe_load_file("_config.yml").fetch("baseurl")
 paths = %w[
@@ -11,7 +12,12 @@ paths = %w[
 chapters = (1..10).to_a
 guides = chapters.map { |n| format("/reading-guides/chapter-%02d-prep/", n) }
 paths.concat(guides)
-lessons = YAML.safe_load_file("winter-2026/_data/schedule.yml").select { |row| row.key?("chapter") }
+schedule = YAML.safe_load_file("winter-2026/_data/schedule.yml")
+lessons = schedule.select { |row| row.key?("chapter") }
+readers = ReadingWindow.current(schedule)
+reader_paths = readers.map { |r| r["url"] }
+reader_paths << "/book-original/" unless readers.empty?
+paths.concat(reader_paths)
 corrections = YAML.safe_load_file("winter-2026/_data/corrections.yml")
 readings = YAML.safe_load_file("winter-2026/_data/readings.yml")
 abort "Check chapter schedule" unless lessons.map { |row| row.values_at("chapter", "path") } == chapters.zip(guides)
@@ -50,6 +56,15 @@ Dir.chdir("_site") do
   abort "Missing translation policy" unless text_page.include?('id="policy"')
   abort "Check course terms" unless terms.positive? && text_page.scan('class="course-term"').size == terms
   abort "Check extra reading count" unless timetable.scan('class="extra-reading"').size == readings.size
+  readers.each do |item|
+    path = base + item.fetch("url")
+    html = pages.fetch(path)
+    abort "Missing reader links: #{path}" unless [timetable, text_page, pages.fetch("#{base}/book-original/")].all? { |s| s.include?(path) }
+    abort "Missing reader guard: #{path}" unless html.include?('content="noindex, noarchive, nosnippet"')
+    folios = html.scan(/id="p(\d+)"/).flatten.map(&:to_i)
+    abort "Check folios: #{path}" unless folios == (item["first"]..item["last"]).to_a
+    abort "Unexpected reader content: #{path}" if html.match?(/3rd ed\. NOTES|CHAPTER [IVX]+ NOTES|POSTSCRIPT NOTES/)
+  end
   lessons.each do |lesson|
     number = lesson.fetch("chapter")
     guide = pages.fetch(base + lesson.fetch("path"))
@@ -82,6 +97,7 @@ Dir.chdir("_site") do
   docs = JSON.parse(File.read("assets/js/search-data.json")).values
   docs.each { |doc| check_link.call(nil, doc.fetch("url")) }
   indexed = docs.map { |doc| doc.fetch("url").split("#").first }.uniq
-  abort "Unexpected search coverage" unless indexed.sort == (pages.keys - ["#{base}/archive/"]).sort
+  hidden = (reader_paths + ["/archive/"]).map { |path| base + path }
+  abort "Unexpected search coverage" unless indexed.sort == (pages.keys - hidden).sort
   puts "Winter course verified: #{pages.size} pages, #{assets.size} assets, #{docs.size} search entries"
 end

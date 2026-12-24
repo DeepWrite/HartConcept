@@ -1,0 +1,15 @@
+---
+layout: course
+---
+<h1>제3판 원문 보기</h1>
+<p lang="en">H. L. A. Hart, <i>The Concept of Law</i>, 3rd ed., Oxford University Press, 2012.</p>
+<p class="term">이번 강독 범위 · {{ site.data.current_readings.first.until }}까지 (한국시간)</p>
+<ol class="guide-contents">
+{% for item in site.data.current_readings %}
+  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a><span>원서 {{ item.first }}~{{ item.last }}쪽</span></li>
+{% endfor %}
+</ol>
+{% for item in site.data.current_readings %}
+<p class="references">{{ item.label }} · 박영사판 {{ item.pages }}쪽 · <a href="{{ item.guide | relative_url }}">강독 가이드</a> · <a href="{{ '/texts/' | relative_url }}#{{ item.corrections }}">교정표</a></p>
+{% endfor %}
+<p class="references">수업용 영문 본문과 각주입니다. 책 뒤에 실린 주석은 제외했습니다. 수업 외 이용과 재배포를 삼가 주세요.</p>

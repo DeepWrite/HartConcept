@@ -34,11 +34,13 @@ permalink: /
       {% if day.path %}<a href="{{ day.path | relative_url }}">{{ day.title }}</a>{% else %}{{ day.title }}{% endif %}
       <div class="question">{{ day.note }}</div>
       {% if day.chapter %}
+      {% assign original = site.data.current_readings | where: 'number', day.chapter | first %}
       {% assign extra = site.data.readings | where: 'chapter', day.chapter | first %}
       {% if extra %}<div class="extra-reading"><a href="{{ day.path | relative_url }}#reading"><strong>추가 강독</strong> · {{ extra.author }} · 공통 발췌본 {{ extra.sheet }}쪽</a></div>{% endif %}
-      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#ch{{ day.chapter }}">교정표</a></div>
+      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#ch{{ day.chapter }}">교정표</a>{% if original %} · <a href="{{ original.url | relative_url }}">제3판 원문 보기</a>{% endif %}</div>
       {% elsif day.postscript %}
-      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#postscript">후기 교정표</a> · <a href="{{ '/reading-guides/' | relative_url }}#postscript">반론과의 연결</a></div>
+      {% assign original = site.data.current_readings | where: 'number', 11 | first %}
+      <div class="lesson-links"><a href="{{ '/texts/' | relative_url }}#postscript">후기 교정표</a> · <a href="{{ '/reading-guides/' | relative_url }}#postscript">반론과의 연결</a>{% if original %} · <a href="{{ original.url | relative_url }}{% if day.title contains '제3~6절' %}#section-3{% endif %}">제3판 원문 보기</a>{% endif %}</div>
       {% endif %}
     </div>
     <div class="pages">{% if day.pages %}{{ day.pages }}쪽{% endif %}</div>

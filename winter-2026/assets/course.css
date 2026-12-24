@@ -134,6 +134,11 @@ body.edition { margin: 0; color: var(--ink); background: var(--paper); font: 16p
 .source-phrase { font: 16px/1.5 var(--book); color: var(--muted); }
 .correction p { font-size: 17px; line-height: 1.8; margin: 8px 0 0; }
 .return { font: 15px var(--ui); }
+.original-text { margin-top: 28px; border-top: 1px solid var(--line); padding: 28px 0; word-break: normal; font: 20px/1.75 Georgia, "Times New Roman", serif; }
+.original-text h1, .original-text h2, .original-text h3 { font-family: Georgia, "Times New Roman", serif; }
+.original-text .footnotes { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 12px; font-size: 16px; }
+.original-page { font: 600 14px/1.4 var(--ui); color: var(--rubric); white-space: nowrap; }
+.original-page:target { background: #f6edcb; }
 .colophon { font-size: 14px; padding: 22px 0 36px; border-top: 3px double var(--ink); margin-top: 46px; color: var(--muted); }
 
 @media (max-width: 900px) {
@@ -162,6 +167,7 @@ body.edition { margin: 0; color: var(--ink); background: var(--paper); font: 16p
   .leaf h1 { font-size: 29px !important; }
   .leaf h2 { font-size: 22px !important; }
   .leaf h3 { font-size: 19px !important; }
+  .original-text { font-size: 18px; }
   .frontispiece { padding: 25px 0 20px; }
   .frontispiece img { width: 41%; object-position: right 24%; }
   .frontispiece h1 { font-size: 30px !important; }
@@ -200,14 +206,19 @@ body.edition { margin: 0; color: var(--ink); background: var(--paper); font: 16p
   .frontispiece .english { font-size: 16px; }
   .frontispiece img { width: 39%; top: 16px; height: calc(100% - 16px); object-position: 90% 26%; }
   .frontispiece .byline { font-size: 13px; }
-  .contents { gap: 0 13px; }
+  .contents { display: grid; grid-template-columns: repeat(4, max-content); justify-content: space-between; gap: 0; }
+  .contents a { text-align: center; }
 }
 @media (max-width: 374px) {
+  .contents a { font-size: 13px; }
   .frontispiece h1 { font-size: 23px !important; }
   .frontispiece .english { font-size: 14px; max-width: 60%; }
   .frontispiece .term { font-size: 11px; }
   .lookup { width: 96px; }
   .edition .series { font-size: 16px; }
+}
+@media (max-width: 335px) {
+  .contents a { font-size: 12px; }
 }
 @media print {
   .mast, .running-title, .chapter-index, .colophon, .frontispiece img { display: none; }
