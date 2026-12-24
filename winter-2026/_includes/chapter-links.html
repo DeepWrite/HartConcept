@@ -1,5 +1,5 @@
 {% assign chapter = site.data.corrections | where: 'number', page.nav_order | first %}
-<p class="references"><a href="{{ '/texts/' | relative_url }}#ch{{ page.nav_order }}">제{{ page.nav_order }}장 교정표 · {{ chapter.items | map: "page" | uniq | join: ", " }}쪽</a>
+<p class="references"><a href="{{ '/texts/' | relative_url }}#ch{{ page.nav_order }}">제{{ page.nav_order }}장 교정표({{ chapter.items | size }}건)</a>
 {% if page.nav_order == 1 %} · <a href="https://myetl.snu.ac.kr/">녹화 강의 및 질문 제출: eTL</a>
 {% elsif page.nav_order == 2 %} · <a href="{{ '/texts/' | relative_url }}#rules">용어 대조</a>
 {% elsif page.nav_order == 3 %} · <a href="{{ '/discussion/' | relative_url }}">발제 안내</a>

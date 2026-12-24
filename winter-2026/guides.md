@@ -54,7 +54,7 @@ permalink: /reading-guides/
 <p class="reading-entry"><a href="{{ lesson.path | relative_url }}#reading"><strong>{{ lesson.date }} · 제{{ work.chapter }}장 · {{ work.focus }}</strong></a><br>{{ work.author }}, “{{ work.title }}” · 공통 발췌본 {{ work.sheet }}쪽 · 후기 {{ work.postscript }}</p>
 {% endfor %}
 
-**314~315쪽과 336쪽**은 제9장과 함께 읽으세요. 법관들이 어떤 규준을 쓰는지는 사실의 문제입니다. 그 규준을 적용할 때도 사실만 확인하면 될까요?
+**314~315쪽과 335~336쪽**은 제9장과 함께 읽으세요. 법관들이 어떤 규준을 쓰는지는 사실의 문제입니다. 그 규준을 적용할 때도 사실만 확인하면 될까요? [사회적 원천을 참조하는 것과 도덕을 참조하지 않는 것]({{ '/texts/' | relative_url }}#reference)을 하트가 어떤 조건에서 연결하는지 보세요.
 
 **321쪽**은 제5장의 교회로 돌아갑니다. 관행이 규칙을 성립시키는 것과 그 규칙을 따를 이유를 보태는 것은 어떻게 다른가요?
 
