@@ -17,7 +17,7 @@ class WinterReader < Jekyll::Generator
       raise "Unexpected reader source" if File.symlink?(source)
       page = add_page(site, entry["url"], entry["title"], "original",
                       "parent" => "제3판 원문 보기", "reading" => entry)
-      page.content = body(File.read(source), entry)
+      page.content = reading(File.read(source), entry)
     end
   end
 
@@ -31,16 +31,46 @@ class WinterReader < Jekyll::Generator
     page
   end
 
-  def body(markdown, entry)
-    # Exclude the book's separate Notes and third-edition commentary. Keep only
-    # footnote definitions actually called by the assigned body.
+  def reading(markdown, entry)
     text = markdown.split(/^---[ \t]*$/, 3).fetch(2)
-    main, notes = text.split(/^##? (?:NOTES|(?:CHAPTER [IVX]+|POSTSCRIPT) NOTES)[ \t]*$/, 2)
-    raise "Missing notes boundary" unless notes && main.lstrip.start_with?("# **")
-    ids = main.scan(/\[\^(\d+)\]/).flatten.uniq
-    defs = notes.lines.select { |line| line =~ /^\[\^(\d+)\]:/ && ids.include?(Regexp.last_match(1)) }
-    raise "Incomplete footnotes" unless defs.length == ids.length
+    chapter = %w[I II III IV V VI VII VIII IX X][entry["number"] - 1]
+    label = chapter ? "CHAPTER #{chapter}" : "POSTSCRIPT"
+    main, notes = text.split(/^## #{label} NOTES[ \t]*$/, 2)
+    raise "Missing #{label} notes" unless notes && main.lstrip.start_with?("# **")
+    hart, third = notes.split(/^## #{label} 3rd ed\. NOTES[ \t]*$/, 2)
+    raise "Missing #{label} third-edition notes" unless third
+    green, footnotes = third.split(/^## FOOTNOTES #{label}[ \t]*$/, 2)
+    # The first file also carries the book-wide introductions to both sets of notes.
+    if entry["number"] == 1
+      main = main.split(/^# NOTES$/, 2).first
+      green = green.split(/(?=^\*Pages\* 3–4\.)/, 2).fetch(1)
+    end
+    title = chapter ? "Notes · H. L. A. Hart" : "Postscript · Alternative beginning to Section 6"
+    parts = [body(main, entry),
+             "## #{title} {#notes}", linked_notes(hart, "notes", entry),
+             "## Notes to the Third Edition · Leslie Green {#green-notes}", linked_notes(green, "green-notes", entry),
+             footnotes.to_s.strip]
+    # The Postscript also defines two footnotes inside its endnote.
+    output = parts.join("\n\n")
+    refs = output.scan(/\[\^(\d+(?:-\d+)?)\](?!:)/).flatten.uniq
+    defs = output.scan(/^\[\^(\d+(?:-\d+)?)\]:/).flatten
+    raise "Incomplete footnotes for #{label}" unless refs.sort == defs.sort
+    output
+  end
 
+  def linked_notes(text, group, entry)
+    raise "Empty #{group}" if text.strip.empty?
+    seen = Hash.new(0)
+    text.strip.gsub(/^(?:\*Pages?\*|Pages?) (\d+)(?:[–-]\d+)?\./) do |label|
+      page = Regexp.last_match(1)
+      raise "Unexpected note page #{page}" unless (entry["first"]..entry["last"]).cover?(page.to_i)
+      seen[page] += 1
+      suffix = seen[page] > 1 ? "-#{seen[page]}" : ""
+      "[#{label}](#p#{page}){: .note-page ##{group}-p#{page}#{suffix}}"
+    end
+  end
+
+  def body(main, entry)
     folios = (entry["first"]..entry["last"]).to_a
     folios.shift unless entry["number"] == 11 # Only the Postscript marks its opening folio.
     main = main.gsub(/\*\*\(p\. (\d+)\)\*\*/) do
@@ -50,6 +80,6 @@ class WinterReader < Jekyll::Generator
     end
     raise "Missing folios" unless folios.empty?
     main.sub!(/^## \*\*3\. THE NATURE OF RULES\*\*$/, '\\0 {#section-3}') if entry["number"] == 11
-    main.rstrip + "\n\n" + defs.join("\n")
+    main.rstrip
   end
 end

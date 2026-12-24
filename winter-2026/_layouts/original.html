@@ -4,6 +4,9 @@ layout: course
 {% assign item = page.reading %}
 <p class="term"><a href="{{ '/book-original/' | relative_url }}">제3판 원문 보기</a> · {{ item.title }}</p>
 <p class="references">원서 {{ item.first }}~{{ item.last }}쪽 · 박영사판 {{ item.pages }}쪽 · <a href="{{ item.guide | relative_url }}">강독 가이드</a> · <a href="{{ '/texts/' | relative_url }}#{{ item.corrections }}">교정표</a></p>
+<nav class="references" aria-label="미주 차례">
+  <a href="#notes">{{ item.notes_title }} · {{ item.notes_pages }}쪽</a> · <a href="#green-notes">그린 제3판 주석 · {{ item.green_pages }}쪽</a>
+</nav>
 <p class="references" lang="en">H. L. A. Hart, <i>The Concept of Law</i>, 3rd ed., Oxford University Press, 2012.{% if item.number == 11 %} Postscript edited by Penelope A. Bulloch and Joseph Raz.{% endif %}</p>
 <article class="original-text" lang="en"{% unless item.number == 11 %} id="p{{ item.first }}"{% endunless %}>
   {{ content }}

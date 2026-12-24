@@ -10,6 +10,8 @@ The chapter number joins the schedule, the ten prep guides and the corrections. 
 
 In `_data/corrections.yml`, use `topic: reference` to connect selected occurrences to `/texts/#reference`; distinguish the use of a criterion from naming, denotation and textual mention.
 
+The winter reader uses only the matching chapters of the existing `OriginalText/CHAPTERS/` release. At build time `_plugins/reading_window.rb` uses the schedule and Korean noon on the last meeting of each pair. Count distinct printed pages of the body, Hart notes and Green notes together. Pairs above the course limit split at noon on the first meeting (currently chapters 7 and 8). The two Postscript meetings share one reading. Links to these materials must be conditional on `site.data.current_readings`; do not add permanent URLs to the guides or search index.
+
 Run `bundle exec jekyll build` and `ruby .github/check-course.rb` from the repository root. The check runs in CI and before Pages upload. Review new routes and assets explicitly in that check. Preview with `bundle exec jekyll serve` at `/HartConcept/`. Pushing to main triggers deployment; release is a separate decision.
 
 The summer 002 tree is preserved at commit `0538673c321c26564b893aa7ed0a60c5a4caec64` (local tag `summer-2026-002`). Use a separate checkout for historical builds, not a second public copy. The winter archive page only describes the previous course. Exclusion from Pages does not restrict access to files already in a public Git history.

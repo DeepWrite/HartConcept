@@ -176,11 +176,11 @@ permalink: /texts/
 
 ### 본문과 함께 읽을 주석 {#notes}
 
-- **제2장 · 349쪽**: ‘맥락적인 사회적 상황에 의거해’는 **그 말이 쓰이는 사회적 상황을 참조해**(*by reference to contextual social situations*)로 읽습니다. 문장의 문법적 형식이 같아도 말하는 이와 듣는 이의 관계에 따라 지시와 탄원이 갈릴 수 있습니다. [참조란 무엇인가](#reference)
-- **제3장 · 355~356쪽**: 355쪽에서 하트는 관할을 넘은 결정을 ‘무효를 이유로 파기할 수 있다’(*liable to be quashed as a nullity*)고 합니다. 43쪽과 마찬가지로 ‘할 수 있다’에 주목하세요. 356쪽에서는 절차가 유효하지 않게 되는 것과 참여자가 처벌받을 수 있는 것을 나눕니다.
-- **제4장 · 360쪽과 362쪽**: *collegiate capacity*는 ‘합의체로서의 자격’입니다. 96~98쪽의 유권자들이 따로 한 행동을 어떤 규칙에 따라 집단의 한 결정으로 셀 수 있는지 찾아보세요.
-- **제6장 · 367쪽**: ‘유효 혹은 무효’(*validity or invalidity*)는 ‘유효한지 여부’입니다. 하트가 켈젠의 근본규범과 대조하며 승인규칙의 **존재**에 관해서는 어떤 질문을 허용하는지 139~140쪽에서 확인하세요.
-- **제6장 · 368~369쪽**: [법의 원천](#sources) 중에서도 판사가 반드시 고려해야 하는 관련 법률과 판단의 이유로 삼아도 좋은 외국 법학자의 저술을 구별합니다. *mandatory*와 *permissive*가 여기서는 **판사가 그 원천을 참조해야 하는지, 참조해도 되는지**를 가릅니다. 제1장 13쪽의 *mandatory rule*과 비교하세요.
-- **제9장 · 382쪽과 409쪽**: 각각 ‘유효하지 않다고 판시했다’(*held … to be invalid*), ‘유효하지 않다’(*are invalid*)로 읽어 보세요. 첫째는 밀고자 사건의 판결을 어떻게 이해했는지에 관한 주석이고, 둘째는 라드브루흐의 주장을 소개하는 주석입니다.
+- **제2장 · 349쪽**: ‘맥락적인 사회적 상황에 의거해’는 **그 말이 쓰이는 사회적 상황을 참조해**(*by reference to contextual social situations*)로 읽습니다. 문장의 문법적 형식이 같아도 말하는 이와 듣는 이의 관계에 따라 지시와 탄원이 갈릴 수 있습니다. [참조란 무엇인가](#reference){% include note-link.html chapter=2 page=18 %}
+- **제3장 · 355~356쪽**: 355쪽에서 하트는 관할을 넘은 결정을 ‘무효를 이유로 파기할 수 있다’(*liable to be quashed as a nullity*)고 합니다. 43쪽과 마찬가지로 ‘할 수 있다’에 주목하세요. 356쪽에서는 절차가 유효하지 않게 되는 것과 참여자가 처벌받을 수 있는 것을 나눕니다.{% include note-link.html chapter=3 page=29 %}
+- **제4장 · 360쪽과 362쪽**: *collegiate capacity*는 ‘합의체로서의 자격’입니다. 96~98쪽의 유권자들이 따로 한 행동을 어떤 규칙에 따라 집단의 한 결정으로 셀 수 있는지 찾아보세요.{% include note-link.html chapter=4 page=54 %}{% include note-link.html chapter=4 page=76 %}
+- **제6장 · 367쪽**: ‘유효 혹은 무효’(*validity or invalidity*)는 ‘유효한지 여부’입니다. 하트가 켈젠의 근본규범과 대조하며 승인규칙의 **존재**에 관해서는 어떤 질문을 허용하는지 139~140쪽에서 확인하세요.{% include note-link.html chapter=6 page=100 %}
+- **제6장 · 368~369쪽**: [법의 원천](#sources) 중에서도 판사가 반드시 고려해야 하는 관련 법률과 판단의 이유로 삼아도 좋은 외국 법학자의 저술을 구별합니다. *mandatory*와 *permissive*가 여기서는 **판사가 그 원천을 참조해야 하는지, 참조해도 되는지**를 가릅니다. 제1장 13쪽의 *mandatory rule*과 비교하세요.{% include note-link.html chapter=6 page=101 %}
+- **제9장 · 382쪽과 409쪽**: 각각 ‘유효하지 않다고 판시했다’(*held … to be invalid*), ‘유효하지 않다’(*are invalid*)로 읽어 보세요. 첫째는 밀고자 사건의 판결을 어떻게 이해했는지에 관한 주석이고, 둘째는 라드브루흐의 주장을 소개하는 주석입니다.{% include note-link.html chapter=9 page=208 %}{% include note-link.html chapter=9 page=207 author="그린" group="green-notes" %}
 
 [추가 강독과 후기의 연결]({{ '/reading-guides/' | relative_url }}#postscript) · [교정표 차례](#corrections)

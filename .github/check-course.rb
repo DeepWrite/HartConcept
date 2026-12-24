@@ -56,6 +56,10 @@ Dir.chdir("_site") do
   abort "Missing translation policy" unless text_page.include?('id="policy"')
   abort "Check course terms" unless terms.positive? && text_page.scan('class="course-term"').size == terms
   abort "Check extra reading count" unless timetable.scan('class="extra-reading"').size == readings.size
+  # Current edition: page-labelled Hart notes, Green notes and footnotes.
+  # The Postscript has one unpaginated Green note, checked by section below.
+  counts = [[9, 6, 12], [4, 4, 1], [12, 5, 2], [11, 3, 8], [10, 4, 0],
+            [14, 8, 0], [17, 8, 3], [15, 6, 2], [12, 8, 6], [17, 3, 1], [1, 0, 77]]
   readers.each do |item|
     path = base + item.fetch("url")
     html = pages.fetch(path)
@@ -63,7 +67,14 @@ Dir.chdir("_site") do
     abort "Missing reader guard: #{path}" unless html.include?('content="noindex, noarchive, nosnippet"')
     folios = html.scan(/id="p(\d+)"/).flatten.map(&:to_i)
     abort "Check folios: #{path}" unless folios == (item["first"]..item["last"]).to_a
-    abort "Unexpected reader content: #{path}" if html.match?(/3rd ed\. NOTES|CHAPTER [IVX]+ NOTES|POSTSCRIPT NOTES/)
+    abort "Unexpected reader content: #{path}" if html.match?(/3rd ed\. NOTES|CHAPTER [IVX]+ NOTES|POSTSCRIPT NOTES|\[\^\d/)
+    %w[notes green-notes].each do |section|
+      abort "Missing #{section}: #{path}" unless html.match?(%r{<h2 id="#{section}">[^<]+</h2>\s*<p>}) &&
+        pages.fetch("#{base}/book-original/").include?(%Q(href="#{path}##{section}"))
+    end
+    anchors = html.scan(/id="((?:green-)?notes-p[\d-]+)"/).flatten
+    found = [anchors.grep(/^notes-/).size, anchors.grep(/^green-/).size, html.scan(/<li id="fn:/).size]
+    abort "Check notes: #{path} #{found}" unless anchors.uniq == anchors && found == counts.fetch(item["number"] - 1)
   end
   lessons.each do |lesson|
     number = lesson.fetch("chapter")

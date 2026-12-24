@@ -134,8 +134,14 @@ body.edition { margin: 0; color: var(--ink); background: var(--paper); font: 16p
 .source-phrase { font: 16px/1.5 var(--book); color: var(--muted); }
 .correction p { font-size: 17px; line-height: 1.8; margin: 8px 0 0; }
 .return { font: 15px var(--ui); }
+html:has(.original-text) { scroll-behavior: auto; }
 .original-text { margin-top: 28px; border-top: 1px solid var(--line); padding: 28px 0; word-break: normal; font: 20px/1.75 Georgia, "Times New Roman", serif; }
 .original-text h1, .original-text h2, .original-text h3 { font-family: Georgia, "Times New Roman", serif; }
+.original-text :is(#notes, #green-notes) { border-top: 3px double var(--ink); padding-top: 22px; }
+.original-text :is(#notes, #green-notes) ~ p { font-size: 0.92em; }
+.original-text .note-page { font-weight: 700; white-space: nowrap; }
+.original-text :is(.note-page, #notes, #green-notes) { scroll-margin-top: 16px; }
+.original-text .note-page:target { background: #f6edcb; }
 .original-text .footnotes { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 12px; font-size: 16px; }
 .original-page { font: 600 14px/1.4 var(--ui); color: var(--rubric); white-space: nowrap; }
 .original-page:target { background: #f6edcb; }

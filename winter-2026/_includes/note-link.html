@@ -1,0 +1,2 @@
+{%- assign active = site.data.current_readings | where: 'number', include.chapter | first -%}
+{%- if active %} [{{ include.author | default: "하트" }} 미주(원서 본문 {{ include.page }}쪽)]({{ active.url | relative_url }}#{{ include.group | default: "notes" }}-p{{ include.page }}){% endif -%}

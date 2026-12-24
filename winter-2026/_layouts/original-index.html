@@ -10,6 +10,6 @@ layout: course
 {% endfor %}
 </ol>
 {% for item in site.data.current_readings %}
-<p class="references">{{ item.label }} · 박영사판 {{ item.pages }}쪽 · <a href="{{ item.guide | relative_url }}">강독 가이드</a> · <a href="{{ '/texts/' | relative_url }}#{{ item.corrections }}">교정표</a></p>
+<p class="references">{{ item.label }} · 박영사판 {{ item.pages }}쪽 · <a href="{{ item.url | relative_url }}#notes">{{ item.notes_title }}</a> · <a href="{{ item.url | relative_url }}#green-notes">그린 제3판 주석</a> · <a href="{{ item.guide | relative_url }}">강독 가이드</a> · <a href="{{ '/texts/' | relative_url }}#{{ item.corrections }}">교정표</a></p>
 {% endfor %}
-<p class="references">수업용 영문 본문과 각주입니다. 책 뒤에 실린 주석은 제외했습니다. 수업 외 이용과 재배포를 삼가 주세요.</p>
+<p class="references">미주와 제3판 주석의 <i lang="en">Page</i>와 <i lang="en">Pages</i>는 원서 본문 쪽수입니다. 수업 외 이용과 재배포를 삼가 주세요.</p>

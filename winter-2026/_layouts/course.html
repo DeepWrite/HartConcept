@@ -33,7 +33,7 @@
           </div>
         </nav>
         {% for item in site.data.current_readings %}{% if page.nav_order == item.number %}
-        <p class="term"><a href="{{ item.url | relative_url }}">제{{ item.number }}장 영문 원문</a> · 원서 {{ item.first }}~{{ item.last }}쪽</p>
+        <p class="term"><a href="{{ item.url | relative_url }}">제{{ item.number }}장 영문 원문</a> · 원서 {{ item.first }}~{{ item.last }}쪽 · <a href="{{ item.url | relative_url }}#notes">{{ item.notes_title }}</a> · <a href="{{ item.url | relative_url }}#green-notes">그린 제3판 주석</a></p>
         {% endif %}{% endfor %}
       {% endif %}
       {% if page.url == '/texts/' and site.data.current_readings.size > 0 %}
