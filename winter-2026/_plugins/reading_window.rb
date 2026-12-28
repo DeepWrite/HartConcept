@@ -35,21 +35,18 @@ module ReadingWindow
     raise "Check winter reading order" unless sessions.map { |r| r["chapter"] } == (1..10).to_a + [nil, nil]
     dates = sessions.map { |row| meeting(row, 12) }
     raise "Check winter reading dates" unless dates == dates.sort.uniq
-    sessions.each_slice(2) do |pair|
+    # The two Postscript meetings share one text until the final meeting.
+    chapters = sessions.select { |row| row["chapter"] }
+    postscript = sessions.select { |row| row["postscript"] }
+    raise "Check Postscript dates" unless postscript.size == 2
+    (chapters + [postscript.last]).each_cons(2) do |pair|
       closes = meeting(pair.last, 12)
       next if now >= closes
-      units = pair.first["postscript"] ? [11] : pair.map { |row| row.fetch("chapter") }
-      # Keep the existing simultaneous limit. Split only an oversized pair
-      # at its first meeting instead of dropping either set of notes.
-      if units.size == 2 && page_count(units) > PAGE_LIMIT
-        first_close = meeting(pair.first, 12)
-        if now < first_close
-          units = [units.first]
-          closes = first_close
-        else
-          units = [units.last]
-        end
-      end
+
+      # Open with I + II, then keep the completed chapter alongside the
+      # next assignment only when both fit, including both sets of notes.
+      units = pair.map { |row| row["postscript"] ? 11 : row.fetch("chapter") }
+      units = [units.last] if page_count(units) > PAGE_LIMIT
       raise "Check reading size" if page_count(units) > PAGE_LIMIT
       return units.map do |n|
         row = pair.find { |r| r["chapter"] == n }
@@ -58,7 +55,7 @@ module ReadingWindow
         {
           "number" => n, "title" => row ? row["title"] : "후기",
           "label" => row ? "제#{n}장" : "후기", "url" => "/book-original/#{slug}/",
-          "pages" => row ? row["pages"] : "#{pair.first['pages'].to_i}~#{pair.last['pages'].split('~').last}",
+          "pages" => row ? row["pages"] : "#{postscript.first['pages'].to_i}~#{postscript.last['pages'].split('~').last}",
           "guide" => row ? row["path"] : "/reading-guides/#postscript",
           "corrections" => row ? "ch#{n}" : "postscript",
           "first" => range.first, "last" => range.last,

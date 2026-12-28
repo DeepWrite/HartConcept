@@ -3,7 +3,13 @@ layout: course
 ---
 <h1>제3판 원문 보기</h1>
 <p lang="en">H. L. A. Hart, <i>The Concept of Law</i>, 3rd ed., Oxford University Press, 2012.</p>
-<p class="term">이번 강독 범위 · {{ site.data.current_readings.first.until }}까지 (한국시간)</p>
+{% if site.data.current_readings.first.number == 11 %}
+<p class="term">공개 종료 예정 · {{ site.data.current_readings.first.until }} (한국시간)</p>
+<p>「후기」는 두 차시에 걸쳐 같은 원문을 읽습니다.</p>
+{% else %}
+<p class="term">다음 갱신 예정 · {{ site.data.current_readings.first.until }} (한국시간)</p>
+<p>수업 후에는 방금 읽은 장과 다음 시간에 읽을 장을 함께 공개합니다. 미주와 주석을 포함해 두 장의 분량이 66쪽을 넘으면 다음 시간에 읽을 장만 공개합니다.</p>
+{% endif %}
 <ol class="guide-contents">
 {% for item in site.data.current_readings %}
   <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a><span>원서 {{ item.first }}~{{ item.last }}쪽</span></li>
