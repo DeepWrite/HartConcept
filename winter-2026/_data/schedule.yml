@@ -14,7 +14,6 @@
   chapter: 2
   path: /reading-guides/chapter-02-prep/
   pages: 23~34
-  format: 일정 최종 협의
   note: 강도의 지시와 법의 차이는 무엇인가?
 - date: 12/30 (수)
   title: 제3장 법의 다양성
@@ -80,14 +79,20 @@
 - date: 1/22 (금)
   title: 휴강
   recess: true
-  note: 기말 소논문 집필일로, 수업 횟수에 포함하지 않습니다.
+  note: 기말 발제문 작성
 - date: 1/25 (월)
-  title: 소규모 학술대회 1
-  format: 후보일
-  note: ‘나의 법 개념’ 소논문 발표와 토론
-  path: /final-paper/
+  title: 휴강
+  recess: true
+  note: 기말 발제문 작성
 - date: 1/27 (수)
-  title: 소규모 학술대회 2
-  format: 후보일 · 학사 확인 필요
-  note: ‘나의 법 개념’ 소논문 발표와 토론
+  title: 기말과제 제출 마감
+  event: true
+  format: 14:00까지
+  note: ‘나의 법 개념’ 발제문 · 본문 기준 A4 3매 내외
+  path: /final-paper/
+- date: 1/28 (목)
+  title: 기말 학술대회
+  event: true
+  format: 시간·장소 별도 안내
+  note: 발제 10분 · 지정토론 5분 이내 · 플로어 토론 순으로 한 편당 총 30분 내외
   path: /final-paper/

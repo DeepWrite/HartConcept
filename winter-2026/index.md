@@ -13,8 +13,8 @@ permalink: /
 </div>
 
 <div class="bulletin">
-  <h2>개강 안내</h2>
-  <p>12월 23일은 오리엔테이션만 진행합니다. 25일 제1장은 <a href="https://myetl.snu.ac.kr/">eTL 녹화 강의</a>로 진행하며, 28일에 이후 일정과 학술대회 날짜를 최종 협의합니다.</p>
+  <h2><a href="{{ '/final-paper/' | relative_url }}">기말 학술대회</a></h2>
+  <p>1월 22일(금)과 25일(월)은 휴강합니다. 발제문은 <strong>1월 27일(수) 14:00까지</strong> 제출하세요. <strong>1월 28일(목)</strong>에 학술대회를 엽니다. 시작 시각과 장소는 따로 안내합니다.</p>
 </div>
 
 <div class="schedule-head">
@@ -27,9 +27,9 @@ permalink: /
 <div class="timetable">
 {% assign meeting = 0 %}
 {% for day in site.data.schedule %}
-  {% unless day.recess %}{% assign meeting = meeting | plus: 1 %}{% endunless %}
+  {% unless day.recess or day.event %}{% assign meeting = meeting | plus: 1 %}{% endunless %}
   <div class="lesson{% if day.recess %} recess{% endif %}">
-    <div class="when"><span>{{ day.date }}</span>{% unless day.recess %}<small>{{ meeting }}회</small>{% endunless %}{% if day.pages %}<span class="mobile-pages">{{ day.pages }}쪽</span>{% endif %}</div>
+    <div class="when"><span>{{ day.date }}</span>{% unless day.recess or day.event %}<small>{{ meeting }}회</small>{% endunless %}{% if day.pages %}<span class="mobile-pages">{{ day.pages }}쪽</span>{% endif %}</div>
     <div class="subject">
       {% if day.path %}<a href="{{ day.path | relative_url }}">{{ day.title }}</a>{% else %}{{ day.title }}{% endif %}
       <div class="question">{{ day.note }}</div>
